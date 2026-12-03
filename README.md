@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="Watershed%20Food%20Systems%20Emblem.png" alt="Watershed Food Systems emblem" width="320">
+</p>
+
 # WatershedFood
 
 Research software for watershed–national agricultural accounting, irrigation, population, and international food-system context.
