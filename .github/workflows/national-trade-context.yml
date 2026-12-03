@@ -1,10 +1,6 @@
 name: National grain trade context
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - python/national_trade_context.py
-      - .github/workflows/national-trade-context.yml
 permissions:
   contents: read
   actions: read
@@ -20,12 +16,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install pandas numpy
-      - uses: actions/download-artifact@v4
-        with:
-          name: basin-country-accounting
-          run-id: 46938867254
-          github-token: ${{ github.token }}
-          path: results/food_typology_all_crops/country_accounting
+      - run: python scripts/stage_pilot_artifact.py basin-country-accounting 46938867254 results/food_typology_all_crops/country_accounting
       - run: python python/national_trade_context.py
       - uses: actions/upload-artifact@v4
         if: always()

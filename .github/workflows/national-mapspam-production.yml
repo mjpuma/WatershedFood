@@ -1,10 +1,6 @@
 name: National MapSPAM production
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - python/national_mapspam_production.py
-      - .github/workflows/national-mapspam-production.yml
 permissions:
   contents: read
 jobs:

@@ -1,10 +1,6 @@
 name: Basin geometry audit
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - 'python/audit_basin_geometries.py'
-      - '.github/workflows/basin-geometry.yml'
 jobs:
   audit:
     runs-on: ubuntu-latest

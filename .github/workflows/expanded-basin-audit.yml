@@ -1,8 +1,5 @@
 name: Expanded basin candidate audit
 on:
-  push:
-    paths:
-      - '.github/workflows/expanded-basin-audit.yml'
   workflow_dispatch:
 jobs:
   audit:

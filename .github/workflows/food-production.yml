@@ -1,10 +1,6 @@
 name: Basin food production pilot
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - python/food_production.py
-      - .github/workflows/food-production.yml
 permissions:
   contents: read
 jobs:

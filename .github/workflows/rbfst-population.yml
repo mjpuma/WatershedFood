@@ -1,10 +1,6 @@
 name: RBFST population integration
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - python/rbfst_population.py
-      - .github/workflows/rbfst-population.yml
 permissions:
   contents: read
   actions: read
@@ -20,12 +16,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install geopandas shapely requests rasterio exactextract pandas numpy
-      - uses: actions/download-artifact@v4
-        with:
-          name: mapspam-all-crops
-          run-id: 46786755986
-          github-token: ${{ github.token }}
-          path: results/food_typology_all_crops
+      - run: python scripts/stage_pilot_artifact.py mapspam-all-crops 46786755986 results/food_typology_all_crops
       - run: python python/audit_basin_geometries.py
       - run: python python/rbfst_population.py
       - uses: actions/upload-artifact@v4

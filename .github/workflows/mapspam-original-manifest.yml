@@ -1,10 +1,6 @@
 name: MapSPAM original release discovery
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - .github/workflows/mapspam-original-manifest.yml
-      - python/audit_mapspam_original_manifest.py
 permissions:
   contents: read
 jobs:

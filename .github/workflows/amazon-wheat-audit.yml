@@ -1,10 +1,6 @@
 name: Amazon wheat cell audit
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - python/audit_amazon_wheat.py
-      - .github/workflows/amazon-wheat-audit.yml
 permissions:
   contents: read
   actions: read
@@ -18,12 +14,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install geopandas shapely requests rasterio exactextract pandas numpy
-      - uses: actions/download-artifact@v4
-        with:
-          name: basin-country-food-overlay
-          run-id: 46723958232
-          github-token: ${{ github.token }}
-          path: results/food_typology
+      - run: python scripts/stage_pilot_artifact.py basin-country-food-overlay 46723958232 results/food_typology
       - run: python python/audit_basin_geometries.py
       - run: python python/audit_amazon_wheat.py
       - uses: actions/upload-artifact@v4

@@ -1,10 +1,6 @@
 name: MapSPAM national reconciliation
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - python/audit_mapspam_national.py
-      - .github/workflows/mapspam-national-audit.yml
 permissions:
   contents: read
 jobs:

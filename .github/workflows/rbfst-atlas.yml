@@ -1,10 +1,6 @@
 name: RBFST descriptive atlas
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - python/rbfst_atlas.py
-      - .github/workflows/rbfst-atlas.yml
 permissions:
   contents: read
   actions: read
@@ -20,30 +16,10 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install geopandas shapely requests rasterio exactextract pandas numpy matplotlib
-      - uses: actions/download-artifact@v4
-        with:
-          name: mapspam-all-crops
-          run-id: 46786755986
-          github-token: ${{ github.token }}
-          path: results/food_typology_all_crops
-      - uses: actions/download-artifact@v4
-        with:
-          name: rbfst-population
-          run-id: 46934153172
-          github-token: ${{ github.token }}
-          path: results/food_typology_all_crops
-      - uses: actions/download-artifact@v4
-        with:
-          name: rbfst-diversity-partition
-          run-id: 46891356294
-          github-token: ${{ github.token }}
-          path: results/food_typology_all_crops
-      - uses: actions/download-artifact@v4
-        with:
-          name: rbfst-productive-capacity
-          run-id: 46935244352
-          github-token: ${{ github.token }}
-          path: results/food_typology_all_crops
+      - run: python scripts/stage_pilot_artifact.py mapspam-all-crops 46786755986 results/food_typology_all_crops
+      - run: python scripts/stage_pilot_artifact.py rbfst-population 46934153172 results/food_typology_all_crops
+      - run: python scripts/stage_pilot_artifact.py rbfst-diversity-partition 46891356294 results/food_typology_all_crops
+      - run: python scripts/stage_pilot_artifact.py rbfst-productive-capacity 46935244352 results/food_typology_all_crops
       - run: python python/audit_basin_geometries.py
       - run: python python/rbfst_atlas.py
       - uses: actions/upload-artifact@v4

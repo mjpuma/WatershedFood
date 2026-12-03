@@ -1,0 +1,35 @@
+name: Standalone pilot verification
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: pip install -r watershed_report/requirements.txt
+      - run: cd watershed_report && sha256sum -c SHA256SUMS.txt
+      - run: python -m compileall -q python scripts
+      - run: |
+          python - <<'PY'
+          import hashlib, json
+          from pathlib import Path
+          root=Path('pilot_artifacts')
+          for row in json.loads((root/'manifest.json').read_text()):
+              assert hashlib.sha256((root/row['file']).read_bytes()).hexdigest()==row['sha256'],row
+          print('Historical dependency archives verified')
+          PY
+      - run: |
+          cp -a watershed_report "$RUNNER_TEMP/pilot"
+          python "$RUNNER_TEMP/pilot/analyze.py"
+          python "$RUNNER_TEMP/pilot/build_report.py"
+          python scripts/check_pilot_reproduction.py watershed_report "$RUNNER_TEMP/pilot"

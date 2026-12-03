@@ -1,10 +1,6 @@
 name: MapSPAM original harvested area equivalence
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - python/audit_mapspam_original_area.py
-      - .github/workflows/mapspam-original-area.yml
 permissions:
   contents: read
 jobs:

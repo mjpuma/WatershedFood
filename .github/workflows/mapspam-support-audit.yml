@@ -1,10 +1,6 @@
 name: MapSPAM source support audit
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - python/audit_mapspam_support.py
-      - .github/workflows/mapspam-support-audit.yml
 permissions:
   contents: read
 jobs:

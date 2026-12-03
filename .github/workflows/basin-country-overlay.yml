@@ -1,12 +1,6 @@
 name: Basin country food system overlay
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - python/basin_country_overlay.py
-      - python/basin_crop_characterization.py
-      - python/food_production.py
-      - .github/workflows/basin-country-overlay.yml
 permissions:
   contents: read
   actions: read

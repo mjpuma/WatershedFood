@@ -385,9 +385,9 @@ Compute crop production and harvested area per resident only for positive report
 | 4 | Expanded basin inventory, empirical typology and sensitivity analysis | Planned |
 | 5 | Optional origin-traced flows, inventories, dietary context, structural network descriptors | Future research |
 
-The World Food Map may inform national dietary relevance via a documented commodity crosswalk; national food lists do not establish quantities consumed or basin-level diets. The GIUH analogy is preserved separately in [GIUH_RESEARCH_NOTE.md](GIUH_RESEARCH_NOTE.md), not a required component.
+The World Food Map may inform national dietary relevance via a documented commodity crosswalk; national food lists do not establish quantities consumed or basin-level diets. The GIUH analogy is preserved separately in [GIUH_RESEARCH_NOTE.md](https://github.com/mjpuma/CMIP_RiverBasin/blob/archive/pre-watershed-split-2026-12-02/docs/GIUH_RESEARCH_NOTE.md), not a required component.
 
-For the historical CMIP evaluation, compare matched model families, with CMIP7 availability treated as preliminary. Crop-location-weighted seasonal climate metrics can supplement conventional basin-area-weighted statistics when appropriate, but climate hazards alone do not establish production losses or food insecurity. The [focused ERL manuscript plan](ERL_RESEARCH_PLAN.md) governs manuscript scope; this protocol is a broader research framework.
+For the historical CMIP evaluation, compare matched model families, with CMIP7 availability treated as preliminary. Crop-location-weighted seasonal climate metrics can supplement conventional basin-area-weighted statistics when appropriate, but climate hazards alone do not establish production losses or food insecurity. The [focused ERL manuscript plan](https://github.com/mjpuma/CMIP_RiverBasin/blob/archive/pre-watershed-split-2026-12-02/docs/ERL_RESEARCH_PLAN.md) governs manuscript scope; this protocol is a broader research framework.
 
 ## 12. Data sources and validation requirements
 

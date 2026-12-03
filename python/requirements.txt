@@ -1,10 +1,8 @@
+geopandas
+shapely>=2
+requests
+rasterio
+exactextract
+pandas
 numpy
-xarray
-netCDF4
-cftime
-geopandas>=1.0
-shapely>=2.0
-pyproj
 matplotlib
-pytest
-intake-esgf>=2026.9.4

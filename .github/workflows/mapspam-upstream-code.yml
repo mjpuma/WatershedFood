@@ -1,10 +1,6 @@
 name: MapSPAM upstream code audit
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - python/audit_mapspam_upstream_code.py
-      - .github/workflows/mapspam-upstream-code.yml
 permissions:
   contents: read
 jobs:

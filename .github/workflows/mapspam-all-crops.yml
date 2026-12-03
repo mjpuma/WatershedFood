@@ -1,9 +1,6 @@
 name: MapSPAM all crops characterization
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - .github/workflows/mapspam-all-crops.yml
 permissions:
   contents: read
   actions: read
