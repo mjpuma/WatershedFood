@@ -1,0 +1,95 @@
+basin,intersection_id,admin_code,iso3,country,area_km2
+mississippi,mississippi__CAN,CAN,CAN,Canada,52582.028416782705
+mississippi,mississippi__USA,USA,USA,United States of America,3191924.2726315213
+mississippi,mississippi__UNASSIGNED,UNASSIGNED,,Unassigned boundary residual,1.5481474183889078e-07
+colorado,colorado__MEX,MEX,MEX,Mexico,14309.09742533995
+colorado,colorado__USA,USA,USA,United States of America,646947.7755289855
+colorado,colorado__UNASSIGNED,UNASSIGNED,,Unassigned boundary residual,17.309960452599526
+la_plata,la_plata__ARG,ARG,ARG,Argentina,1162030.0997316064
+la_plata,la_plata__BOL,BOL,BOL,Bolivia,220814.07135374434
+la_plata,la_plata__BRA,BRA,BRA,Brazil,1414856.3170532244
+la_plata,la_plata__BRI,BRI,-99,Brazilian Island,2.824552879019748
+la_plata,la_plata__PRY,PRY,PRY,Paraguay,399901.28618739516
+la_plata,la_plata__URY,URY,URY,Uruguay,134498.84514902087
+la_plata,la_plata__UNASSIGNED,UNASSIGNED,,Unassigned boundary residual,916.8017849601049
+amazon,amazon__BOL,BOL,BOL,Bolivia,713713.8287237509
+amazon,amazon__BRA,BRA,BRA,Brazil,3726811.1130848806
+amazon,amazon__COL,COL,COL,Colombia,339293.63862234796
+amazon,amazon__ECU,ECU,ECU,Ecuador,130169.12965293838
+amazon,amazon__FRA,FRA,-99,France,94.1971453024351
+amazon,amazon__GUY,GUY,GUY,Guyana,12951.377425099952
+amazon,amazon__PER,PER,PER,Peru,960531.2346591722
+amazon,amazon__SUR,SUR,SUR,Suriname,165.77176941590858
+amazon,amazon__VEN,VEN,VEN,Venezuela,53118.86272435188
+amazon,amazon__UNASSIGNED,UNASSIGNED,,Unassigned boundary residual,4151.0611124707
+danube,danube__ALB,ALB,ALB,Albania,126.04712830309906
+danube,danube__AUT,AUT,AUT,Austria,80454.27364537388
+danube,danube__BGR,BGR,BGR,Bulgaria,48582.00381102036
+danube,danube__BIH,BIH,BIH,Bosnia and Herzegovina,38051.36585816181
+danube,danube__CHE,CHE,CHE,Switzerland,1748.0248173466728
+danube,danube__CZE,CZE,CZE,Czechia,22027.444789475736
+danube,danube__DEU,DEU,DEU,Germany,55923.36381498715
+danube,danube__HRV,HRV,HRV,Croatia,33465.856064684565
+danube,danube__HUN,HUN,HUN,Hungary,93200.70581688595
+danube,danube__ITA,ITA,ITA,Italy,645.3551321401977
+danube,danube__KOS,KOS,-99,Kosovo,5445.34620653699
+danube,danube__MDA,MDA,MDA,Moldova,12172.807562142869
+danube,danube__MKD,MKD,MKD,North Macedonia,29.42345609205973
+danube,danube__MNE,MNE,MNE,Montenegro,6707.307508954888
+danube,danube__POL,POL,POL,Poland,829.3661502389803
+danube,danube__ROU,ROU,ROU,Romania,228974.10916040593
+danube,danube__SRB,SRB,SRB,Republic of Serbia,76456.75546285247
+danube,danube__SVK,SVK,SVK,Slovakia,46579.60356912244
+danube,danube__SVN,SVN,SVN,Slovenia,16054.420594565994
+danube,danube__UKR,UKR,UKR,Ukraine,29861.567980828986
+danube,danube__UNASSIGNED,UNASSIGNED,,Unassigned boundary residual,9.862836866277115e-05
+nile,nile__BDI,BDI,BDI,Burundi,13430.122853645506
+nile,nile__BRT,BRT,-99,Bir Tawil,2019.4538402713017
+nile,nile__CAF,CAF,CAF,Central African Republic,71.17985502726484
+nile,nile__COD,COD,COD,Democratic Republic of the Congo,19325.887888637928
+nile,nile__EGY,EGY,EGY,Egypt,257676.85161816987
+nile,nile__ERI,ERI,ERI,Eritrea,25282.89792539131
+nile,nile__ETH,ETH,ETH,Ethiopia,365860.69257835293
+nile,nile__KEN,KEN,KEN,Kenya,50721.82545947138
+nile,nile__LBY,LBY,LBY,Libya,1784.5115570786386
+nile,nile__RWA,RWA,RWA,Rwanda,20623.645964243962
+nile,nile__SDN,SDN,SDN,Sudan,1572873.1595016413
+nile,nile__SDS,SDS,SSD,South Sudan,613725.6995714053
+nile,nile__TCD,TCD,TCD,Chad,39236.673733866235
+nile,nile__TZA,TZA,TZA,United Republic of Tanzania,119075.06467006022
+nile,nile__UGA,UGA,UGA,Uganda,237608.49956814316
+nile,nile__UNASSIGNED,UNASSIGNED,,Unassigned boundary residual,1561.227703332112
+zambezi,zambezi__AGO,AGO,AGO,Angola,253664.9360697368
+zambezi,zambezi__BWA,BWA,BWA,Botswana,17132.10729079643
+zambezi,zambezi__COD,COD,COD,Democratic Republic of the Congo,1131.863075065264
+zambezi,zambezi__MOZ,MOZ,MOZ,Mozambique,157592.6835122864
+zambezi,zambezi__MWI,MWI,MWI,Malawi,111302.1095372839
+zambezi,zambezi__NAM,NAM,NAM,Namibia,17146.369773142207
+zambezi,zambezi__TZA,TZA,TZA,United Republic of Tanzania,27604.36893870482
+zambezi,zambezi__ZMB,ZMB,ZMB,Zambia,575807.8449400658
+zambezi,zambezi__ZWE,ZWE,ZWE,Zimbabwe,211790.67194595566
+zambezi,zambezi__UNASSIGNED,UNASSIGNED,,Unassigned boundary residual,15.303478387040776
+mekong,mekong__CHN,CHN,CHN,China,164901.63225446304
+mekong,mekong__KHM,KHM,KHM,Cambodia,154103.8074607053
+mekong,mekong__LAO,LAO,LAO,Laos,205037.71421190232
+mekong,mekong__MMR,MMR,MMR,Myanmar,21513.17084101127
+mekong,mekong__THA,THA,THA,Thailand,187023.01685754943
+mekong,mekong__VNM,VNM,VNM,Vietnam,48053.63547463215
+mekong,mekong__UNASSIGNED,UNASSIGNED,,Unassigned boundary residual,796.3018315831752
+yellow,yellow__CHN,CHN,CHN,China,963341.4296004329
+yellow,yellow__UNASSIGNED,UNASSIGNED,,Unassigned boundary residual,3.5112957993627383
+ganges_brahmaputra,ganges_brahmaputra__BGD,BGD,BGD,Bangladesh,113223.18130165893
+ganges_brahmaputra,ganges_brahmaputra__BTN,BTN,BTN,Bhutan,40421.32194733095
+ganges_brahmaputra,ganges_brahmaputra__CHN,CHN,CHN,China,318344.47238033917
+ganges_brahmaputra,ganges_brahmaputra__IND,IND,IND,India,1006346.5101811086
+ganges_brahmaputra,ganges_brahmaputra__MMR,MMR,MMR,Myanmar,1650.8677950646615
+ganges_brahmaputra,ganges_brahmaputra__NPL,NPL,NPL,Nepal,147101.85559022622
+ganges_brahmaputra,ganges_brahmaputra__UNASSIGNED,UNASSIGNED,,Unassigned boundary residual,3016.4481680962717
+indus,indus__AFG,AFG,AFG,Afghanistan,70716.69883818085
+indus,indus__CHN,CHN,CHN,China,96114.64344798274
+indus,indus__IND,IND,IND,India,187190.98180931175
+indus,indus__KAS,KAS,-99,Siachen Glacier,2081.174630831992
+indus,indus__NPL,NPL,NPL,Nepal,3.96446567330375
+indus,indus__PAK,PAK,PAK,Pakistan,508321.8838114242
+indus,indus__UNASSIGNED,UNASSIGNED,,Unassigned boundary residual,22.57540470190632
+murray_darling,murray_darling__AUS,AUS,AUS,Australia,1054594.3551633358

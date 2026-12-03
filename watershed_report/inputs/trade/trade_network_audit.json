@@ -1,0 +1,60 @@
+{
+  "sheaf_source": "https://raw.githubusercontent.com/mjpuma/sheaf-model/main/data/faostat_network/",
+  "source_window": "2019-2021 mean",
+  "mapspam_year": 2020,
+  "country_crosswalk": "SHEAF country_conversion_table.csv, candidate only; unresolved mappings retained",
+  "cross_border_only": true,
+  "crops": [
+    {
+      "crop": "wheat",
+      "matrix_exporter_nodes": 195,
+      "matrix_importer_nodes": 195,
+      "importer_code_sources": {
+        "sheaf_fixed": 194,
+        "foodshock_supplement": 1
+      },
+      "supplementary_importer_codes": {
+        "276": "SDN"
+      },
+      "unmatched_exporter_labels": [],
+      "unmatched_importer_codes": [],
+      "eligible_country_intersections": 78,
+      "network_matched_intersections": 77,
+      "note": "weights are unit-agnostic per SHEAF; the ratio is not national import dependence"
+    },
+    {
+      "crop": "maize",
+      "matrix_exporter_nodes": 195,
+      "matrix_importer_nodes": 195,
+      "importer_code_sources": {
+        "sheaf_fixed": 194,
+        "foodshock_supplement": 1
+      },
+      "supplementary_importer_codes": {
+        "276": "SDN"
+      },
+      "unmatched_exporter_labels": [],
+      "unmatched_importer_codes": [],
+      "eligible_country_intersections": 78,
+      "network_matched_intersections": 77,
+      "note": "weights are unit-agnostic per SHEAF; the ratio is not national import dependence"
+    },
+    {
+      "crop": "rice",
+      "matrix_exporter_nodes": 195,
+      "matrix_importer_nodes": 195,
+      "importer_code_sources": {
+        "sheaf_fixed": 194,
+        "foodshock_supplement": 1
+      },
+      "supplementary_importer_codes": {
+        "276": "SDN"
+      },
+      "unmatched_exporter_labels": [],
+      "unmatched_importer_codes": [],
+      "eligible_country_intersections": 78,
+      "network_matched_intersections": 77,
+      "note": "weights are unit-agnostic per SHEAF; the ratio is not national import dependence"
+    }
+  ]
+}

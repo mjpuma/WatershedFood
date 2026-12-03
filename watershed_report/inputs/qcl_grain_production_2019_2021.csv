@@ -1,0 +1,1606 @@
+Area Code,Area,Item Code,Element Code,Year,Unit,Value,Flag,crop
+2,Afghanistan,56,5510,2019,t,184671.0,A,maize
+2,Afghanistan,56,5510,2020,t,271776.0,A,maize
+2,Afghanistan,56,5510,2021,t,264314.0,A,maize
+2,Afghanistan,27,5510,2019,t,570900.0,A,rice
+2,Afghanistan,27,5510,2020,t,655400.0,A,rice
+2,Afghanistan,27,5510,2021,t,622300.0,A,rice
+2,Afghanistan,15,5510,2019,t,4890000.0,A,wheat
+2,Afghanistan,15,5510,2020,t,5185000.0,A,wheat
+2,Afghanistan,15,5510,2021,t,4017657.0,A,wheat
+3,Albania,56,5510,2019,t,388951.0,A,maize
+3,Albania,56,5510,2020,t,399125.0,A,maize
+3,Albania,56,5510,2021,t,414270.8,A,maize
+3,Albania,27,5510,2020,t,,M,rice
+3,Albania,27,5510,2021,t,,M,rice
+3,Albania,15,5510,2019,t,233218.0,A,wheat
+3,Albania,15,5510,2020,t,233430.0,A,wheat
+3,Albania,15,5510,2021,t,225170.9,A,wheat
+4,Algeria,56,5510,2019,t,6368.0,A,maize
+4,Algeria,56,5510,2020,t,3221.0,A,maize
+4,Algeria,56,5510,2021,t,18491.0,A,maize
+4,Algeria,27,5510,2019,t,308.07,E,rice
+4,Algeria,27,5510,2020,t,310.93,I,rice
+4,Algeria,27,5510,2021,t,315.35,I,rice
+4,Algeria,15,5510,2019,t,3876876.0,A,wheat
+4,Algeria,15,5510,2020,t,3106754.0,A,wheat
+4,Algeria,15,5510,2021,t,2168386.0,A,wheat
+7,Angola,56,5510,2019,t,2818684.0,A,maize
+7,Angola,56,5510,2020,t,2972177.0,A,maize
+7,Angola,56,5510,2021,t,2970208.0,A,maize
+7,Angola,27,5510,2019,t,10102.0,A,rice
+7,Angola,27,5510,2020,t,10567.0,A,rice
+7,Angola,27,5510,2021,t,10514.0,A,rice
+7,Angola,15,5510,2019,t,5544.29,I,wheat
+7,Angola,15,5510,2020,t,4375.0,A,wheat
+7,Angola,15,5510,2021,t,9368.0,A,wheat
+8,Antigua and Barbuda,56,5510,2019,t,51.04,E,maize
+8,Antigua and Barbuda,56,5510,2020,t,55.67,I,maize
+8,Antigua and Barbuda,56,5510,2021,t,47.88,E,maize
+9,Argentina,56,5510,2019,t,56860704.0,A,maize
+9,Argentina,56,5510,2020,t,58395811.0,A,maize
+9,Argentina,56,5510,2021,t,60525805.0,A,maize
+9,Argentina,27,5510,2019,t,1189866.0,A,rice
+9,Argentina,27,5510,2020,t,1222910.0,A,rice
+9,Argentina,27,5510,2021,t,1453187.0,A,rice
+9,Argentina,15,5510,2019,t,19776942.0,A,wheat
+9,Argentina,15,5510,2020,t,17644277.0,A,wheat
+9,Argentina,15,5510,2021,t,22150287.0,A,wheat
+1,Armenia,56,5510,2019,t,4758.0,A,maize
+1,Armenia,56,5510,2020,t,6466.8,A,maize
+1,Armenia,56,5510,2021,t,6291.9,A,maize
+1,Armenia,15,5510,2019,t,112621.0,A,wheat
+1,Armenia,15,5510,2020,t,131951.2,A,wheat
+1,Armenia,15,5510,2021,t,97160.1,A,wheat
+10,Australia,56,5510,2019,t,327206.16,A,maize
+10,Australia,56,5510,2020,t,267551.56,A,maize
+10,Australia,56,5510,2021,t,305655.87,A,maize
+10,Australia,27,5510,2019,t,66835.34,A,rice
+10,Australia,27,5510,2020,t,50226.33,A,rice
+10,Australia,27,5510,2021,t,422977.54,A,rice
+10,Australia,15,5510,2019,t,14480217.44,A,wheat
+10,Australia,15,5510,2020,t,31922554.7,A,wheat
+10,Australia,15,5510,2021,t,36237477.23,A,wheat
+11,Austria,56,5510,2019,t,2298880.0,A,maize
+11,Austria,56,5510,2020,t,2411930.0,A,maize
+11,Austria,56,5510,2021,t,2434900.0,A,maize
+11,Austria,15,5510,2019,t,1596880.0,A,wheat
+11,Austria,15,5510,2020,t,1652740.0,A,wheat
+11,Austria,15,5510,2021,t,1547600.0,A,wheat
+52,Azerbaijan,56,5510,2019,t,283569.6,A,maize
+52,Azerbaijan,56,5510,2020,t,314512.4,A,maize
+52,Azerbaijan,56,5510,2021,t,279248.3,A,maize
+52,Azerbaijan,27,5510,2019,t,11070.0,A,rice
+52,Azerbaijan,27,5510,2020,t,9397.3,A,rice
+52,Azerbaijan,27,5510,2021,t,10062.3,A,rice
+52,Azerbaijan,15,5510,2019,t,2114138.8,A,wheat
+52,Azerbaijan,15,5510,2020,t,1818664.8,A,wheat
+52,Azerbaijan,15,5510,2021,t,1837188.4,A,wheat
+12,Bahamas,56,5510,2019,t,612.84,I,maize
+12,Bahamas,56,5510,2020,t,600.51,I,maize
+12,Bahamas,56,5510,2021,t,610.14,I,maize
+16,Bangladesh,56,5510,2019,t,3569321.0,A,maize
+16,Bangladesh,56,5510,2020,t,4015306.0,A,maize
+16,Bangladesh,56,5510,2021,t,4116438.0,A,maize
+16,Bangladesh,27,5510,2019,t,54784186.92,A,rice
+16,Bangladesh,27,5510,2020,t,56056815.18,A,rice
+16,Bangladesh,27,5510,2021,t,56772472.25,A,rice
+16,Bangladesh,15,5510,2019,t,1016811.0,A,wheat
+16,Bangladesh,15,5510,2020,t,1029000.0,A,wheat
+16,Bangladesh,15,5510,2021,t,1085368.0,A,wheat
+14,Barbados,56,5510,2019,t,42.0,A,maize
+14,Barbados,56,5510,2020,t,86.0,A,maize
+14,Barbados,56,5510,2021,t,49.9,A,maize
+57,Belarus,56,5510,2019,t,1095331.0,A,maize
+57,Belarus,56,5510,2020,t,1075833.0,A,maize
+57,Belarus,56,5510,2021,t,1148000.0,A,maize
+57,Belarus,15,5510,2019,t,2308660.0,A,wheat
+57,Belarus,15,5510,2020,t,2848391.0,A,wheat
+57,Belarus,15,5510,2021,t,2441000.0,A,wheat
+255,Belgium,56,5510,2019,t,429220.0,A,maize
+255,Belgium,56,5510,2020,t,421010.0,A,maize
+255,Belgium,56,5510,2021,t,449890.0,A,maize
+255,Belgium,27,5510,2019,t,0.0,A,rice
+255,Belgium,27,5510,2020,t,0.0,A,rice
+255,Belgium,27,5510,2021,t,0.0,A,rice
+255,Belgium,15,5510,2019,t,1902380.0,A,wheat
+255,Belgium,15,5510,2020,t,1741480.0,A,wheat
+255,Belgium,15,5510,2021,t,1629180.0,A,wheat
+23,Belize,56,5510,2019,t,58049.0,A,maize
+23,Belize,56,5510,2020,t,83339.0,A,maize
+23,Belize,56,5510,2021,t,108743.0,A,maize
+23,Belize,27,5510,2019,t,13900.0,A,rice
+23,Belize,27,5510,2020,t,13942.0,A,rice
+23,Belize,27,5510,2021,t,14990.0,A,rice
+53,Benin,56,5510,2019,t,1580750.0,A,maize
+53,Benin,56,5510,2020,t,1611615.13,A,maize
+53,Benin,56,5510,2021,t,1628148.88,A,maize
+53,Benin,27,5510,2019,t,406082.78,A,rice
+53,Benin,27,5510,2020,t,411578.14,A,rice
+53,Benin,27,5510,2021,t,519666.84,A,rice
+18,Bhutan,56,5510,2019,t,46235.35,A,maize
+18,Bhutan,56,5510,2020,t,40964.62,A,maize
+18,Bhutan,56,5510,2021,t,30938.64,A,maize
+18,Bhutan,27,5510,2019,t,49948.05,A,rice
+18,Bhutan,27,5510,2020,t,54088.4,A,rice
+18,Bhutan,27,5510,2021,t,40507.9,A,rice
+18,Bhutan,15,5510,2019,t,1318.54,A,wheat
+18,Bhutan,15,5510,2020,t,1623.24,A,wheat
+18,Bhutan,15,5510,2021,t,1168.94,A,wheat
+19,Bolivia (Plurinational State of),56,5510,2019,t,987503.0,A,maize
+19,Bolivia (Plurinational State of),56,5510,2020,t,954833.0,A,maize
+19,Bolivia (Plurinational State of),56,5510,2021,t,1250330.22,A,maize
+19,Bolivia (Plurinational State of),27,5510,2019,t,600044.0,A,rice
+19,Bolivia (Plurinational State of),27,5510,2020,t,487427.0,A,rice
+19,Bolivia (Plurinational State of),27,5510,2021,t,550181.52,A,rice
+19,Bolivia (Plurinational State of),15,5510,2019,t,237127.0,A,wheat
+19,Bolivia (Plurinational State of),15,5510,2020,t,311310.0,A,wheat
+19,Bolivia (Plurinational State of),15,5510,2021,t,337098.61,A,wheat
+80,Bosnia and Herzegovina,56,5510,2019,t,1235596.0,A,maize
+80,Bosnia and Herzegovina,56,5510,2020,t,1426356.0,A,maize
+80,Bosnia and Herzegovina,56,5510,2021,t,893124.0,A,maize
+80,Bosnia and Herzegovina,15,5510,2019,t,264769.0,A,wheat
+80,Bosnia and Herzegovina,15,5510,2020,t,321804.0,A,wheat
+80,Bosnia and Herzegovina,15,5510,2021,t,314382.0,A,wheat
+20,Botswana,56,5510,2019,t,7277.64,A,maize
+20,Botswana,56,5510,2020,t,61946.57,A,maize
+20,Botswana,56,5510,2021,t,67436.11,A,maize
+20,Botswana,15,5510,2019,t,377.0,A,wheat
+20,Botswana,15,5510,2020,t,1028.1,A,wheat
+20,Botswana,15,5510,2021,t,1280.0,A,wheat
+21,Brazil,56,5510,2019,t,101126409.0,A,maize
+21,Brazil,56,5510,2020,t,103990935.0,A,maize
+21,Brazil,56,5510,2021,t,88272116.0,A,maize
+21,Brazil,27,5510,2019,t,10368639.0,A,rice
+21,Brazil,27,5510,2020,t,11091011.0,A,rice
+21,Brazil,27,5510,2021,t,11660605.0,A,rice
+21,Brazil,15,5510,2019,t,5590815.0,A,wheat
+21,Brazil,15,5510,2020,t,6344079.0,A,wheat
+21,Brazil,15,5510,2021,t,7878413.0,A,wheat
+26,Brunei Darussalam,27,5510,2019,t,2300.0,A,rice
+26,Brunei Darussalam,27,5510,2020,t,3900.0,A,rice
+26,Brunei Darussalam,27,5510,2021,t,4100.0,A,rice
+27,Bulgaria,56,5510,2019,t,4059790.0,A,maize
+27,Bulgaria,56,5510,2020,t,3014090.0,A,maize
+27,Bulgaria,56,5510,2021,t,3427310.0,A,maize
+27,Bulgaria,27,5510,2019,t,70920.0,A,rice
+27,Bulgaria,27,5510,2020,t,65810.0,A,rice
+27,Bulgaria,27,5510,2021,t,58120.0,A,rice
+27,Bulgaria,15,5510,2019,t,6319630.0,A,wheat
+27,Bulgaria,15,5510,2020,t,4847940.0,A,wheat
+27,Bulgaria,15,5510,2021,t,7342990.0,A,wheat
+233,Burkina Faso,56,5510,2019,t,1710897.56,A,maize
+233,Burkina Faso,56,5510,2020,t,1920101.0,A,maize
+233,Burkina Faso,56,5510,2021,t,1853510.0,A,maize
+233,Burkina Faso,27,5510,2019,t,376527.25,A,rice
+233,Burkina Faso,27,5510,2020,t,451421.0,A,rice
+233,Burkina Faso,27,5510,2021,t,451014.0,A,rice
+29,Burundi,56,5510,2019,t,270813.0,A,maize
+29,Burundi,56,5510,2020,t,405650.0,A,maize
+29,Burundi,56,5510,2021,t,610450.0,A,maize
+29,Burundi,27,5510,2019,t,241210.7,A,rice
+29,Burundi,27,5510,2020,t,150000.0,X,rice
+29,Burundi,27,5510,2021,t,120000.0,X,rice
+29,Burundi,15,5510,2019,t,4894.0,A,wheat
+29,Burundi,15,5510,2020,t,4078.0,A,wheat
+29,Burundi,15,5510,2021,t,9295.0,A,wheat
+35,Cabo Verde,56,5510,2019,t,640.0,A,maize
+35,Cabo Verde,56,5510,2020,t,432.0,A,maize
+35,Cabo Verde,56,5510,2021,t,449.0,A,maize
+115,Cambodia,56,5510,2019,t,895000.0,X,maize
+115,Cambodia,56,5510,2020,t,900000.0,X,maize
+115,Cambodia,56,5510,2021,t,699000.0,X,maize
+115,Cambodia,27,5510,2019,t,10885700.0,A,rice
+115,Cambodia,27,5510,2020,t,10936000.0,A,rice
+115,Cambodia,27,5510,2021,t,12207000.0,A,rice
+32,Cameroon,56,5510,2019,t,2217214.9,A,maize
+32,Cameroon,56,5510,2020,t,2087957.1,A,maize
+32,Cameroon,56,5510,2021,t,2100000.0,X,maize
+32,Cameroon,27,5510,2019,t,292850.1,A,rice
+32,Cameroon,27,5510,2020,t,290449.1,A,rice
+32,Cameroon,27,5510,2021,t,315300.0,A,rice
+32,Cameroon,15,5510,2019,t,500.0,E,wheat
+32,Cameroon,15,5510,2020,t,666.67,E,wheat
+32,Cameroon,15,5510,2021,t,622.22,E,wheat
+33,Canada,56,5510,2019,t,13403900.0,A,maize
+33,Canada,56,5510,2020,t,13563300.0,A,maize
+33,Canada,56,5510,2021,t,14610792.0,A,maize
+33,Canada,15,5510,2019,t,32669800.0,A,wheat
+33,Canada,15,5510,2020,t,35437200.0,A,wheat
+33,Canada,15,5510,2021,t,22422100.0,A,wheat
+37,Central African Republic,56,5510,2019,t,103531.0,A,maize
+37,Central African Republic,56,5510,2020,t,202077.0,A,maize
+37,Central African Republic,56,5510,2021,t,208140.0,A,maize
+37,Central African Republic,27,5510,2019,t,12552.0,A,rice
+37,Central African Republic,27,5510,2020,t,48801.0,A,rice
+37,Central African Republic,27,5510,2021,t,50265.0,A,rice
+39,Chad,56,5510,2019,t,414606.0,A,maize
+39,Chad,56,5510,2020,t,407371.45,A,maize
+39,Chad,56,5510,2021,t,364630.68,A,maize
+39,Chad,27,5510,2019,t,290563.0,A,rice
+39,Chad,27,5510,2020,t,278052.85,A,rice
+39,Chad,27,5510,2021,t,242646.7,A,rice
+39,Chad,15,5510,2019,t,1613.0,A,wheat
+39,Chad,15,5510,2020,t,1815.0,A,wheat
+39,Chad,15,5510,2021,t,1539.53,A,wheat
+40,Chile,56,5510,2019,t,973177.6,A,maize
+40,Chile,56,5510,2020,t,592988.0,A,maize
+40,Chile,56,5510,2021,t,793821.78,A,maize
+40,Chile,27,5510,2019,t,174897.2,A,rice
+40,Chile,27,5510,2020,t,169697.0,A,rice
+40,Chile,27,5510,2021,t,146085.1,A,rice
+40,Chile,15,5510,2019,t,1399919.0,A,wheat
+40,Chile,15,5510,2020,t,1230988.0,A,wheat
+40,Chile,15,5510,2021,t,1353607.94,A,wheat
+351,China,56,5510,2019,t,260957662.0,A,maize
+351,China,56,5510,2020,t,260876476.33,A,maize
+351,China,56,5510,2021,t,272762124.0,A,maize
+351,China,27,5510,2019,t,211405211.0,A,rice
+351,China,27,5510,2020,t,213610729.0,A,rice
+351,China,27,5510,2021,t,214403870.0,A,rice
+351,China,15,5510,2019,t,133601131.0,A,wheat
+351,China,15,5510,2020,t,134256000.0,A,wheat
+351,China,15,5510,2021,t,136949000.0,A,wheat
+96,"China, Hong Kong SAR",27,5510,2020,t,,M,rice
+96,"China, Hong Kong SAR",27,5510,2021,t,,M,rice
+41,"China, mainland",56,5510,2019,t,260778900.0,A,maize
+41,"China, mainland",56,5510,2020,t,260670000.0,A,maize
+41,"China, mainland",56,5510,2021,t,272552000.0,A,maize
+41,"China, mainland",27,5510,2019,t,209614000.0,A,rice
+41,"China, mainland",27,5510,2020,t,211860000.0,A,rice
+41,"China, mainland",27,5510,2021,t,212843000.0,A,rice
+41,"China, mainland",15,5510,2019,t,133596300.0,A,wheat
+41,"China, mainland",15,5510,2020,t,134250000.0,A,wheat
+41,"China, mainland",15,5510,2021,t,136946000.0,A,wheat
+214,"China, Taiwan Province of",56,5510,2019,t,178762.0,A,maize
+214,"China, Taiwan Province of",56,5510,2020,t,206476.33,A,maize
+214,"China, Taiwan Province of",56,5510,2021,t,210124.0,A,maize
+214,"China, Taiwan Province of",27,5510,2019,t,1791211.0,A,rice
+214,"China, Taiwan Province of",27,5510,2020,t,1750729.0,A,rice
+214,"China, Taiwan Province of",27,5510,2021,t,1560870.0,A,rice
+214,"China, Taiwan Province of",15,5510,2019,t,4831.0,A,wheat
+214,"China, Taiwan Province of",15,5510,2020,t,6000.0,X,wheat
+214,"China, Taiwan Province of",15,5510,2021,t,3000.0,X,wheat
+44,Colombia,56,5510,2019,t,1394862.99,A,maize
+44,Colombia,56,5510,2020,t,1392895.19,A,maize
+44,Colombia,56,5510,2021,t,1551015.74,A,maize
+44,Colombia,27,5510,2019,t,2639200.0,A,rice
+44,Colombia,27,5510,2020,t,3038500.0,A,rice
+44,Colombia,27,5510,2021,t,2980400.0,A,rice
+44,Colombia,15,5510,2019,t,5684.02,A,wheat
+44,Colombia,15,5510,2020,t,6295.0,A,wheat
+44,Colombia,15,5510,2021,t,6965.0,A,wheat
+45,Comoros,56,5510,2019,t,17583.0,A,maize
+45,Comoros,56,5510,2020,t,18138.0,A,maize
+45,Comoros,56,5510,2021,t,18693.0,A,maize
+45,Comoros,27,5510,2019,t,5.0,A,rice
+45,Comoros,27,5510,2020,t,5.0,A,rice
+45,Comoros,27,5510,2021,t,4.0,A,rice
+46,Congo,56,5510,2019,t,14000.0,X,maize
+46,Congo,56,5510,2020,t,13000.0,X,maize
+46,Congo,56,5510,2021,t,13000.0,X,maize
+46,Congo,27,5510,2019,t,1122.56,I,rice
+46,Congo,27,5510,2020,t,1075.68,I,rice
+46,Congo,27,5510,2021,t,1000.0,X,rice
+48,Costa Rica,56,5510,2019,t,13305.7,A,maize
+48,Costa Rica,56,5510,2020,t,14181.0,A,maize
+48,Costa Rica,56,5510,2021,t,6026.0,A,maize
+48,Costa Rica,27,5510,2019,t,157015.5,A,rice
+48,Costa Rica,27,5510,2020,t,137504.0,A,rice
+48,Costa Rica,27,5510,2021,t,151018.0,A,rice
+107,Côte d'Ivoire,56,5510,2019,t,1102433.0,A,maize
+107,Côte d'Ivoire,56,5510,2020,t,1175715.0,A,maize
+107,Côte d'Ivoire,56,5510,2021,t,1139557.0,A,maize
+107,Côte d'Ivoire,27,5510,2019,t,1883956.0,A,rice
+107,Côte d'Ivoire,27,5510,2020,t,1481182.0,A,rice
+107,Côte d'Ivoire,27,5510,2021,t,1659000.0,A,rice
+98,Croatia,56,5510,2019,t,2298320.0,A,maize
+98,Croatia,56,5510,2020,t,2430600.0,A,maize
+98,Croatia,56,5510,2021,t,2242120.0,A,maize
+98,Croatia,27,5510,2019,t,0.0,A,rice
+98,Croatia,27,5510,2020,t,0.0,A,rice
+98,Croatia,27,5510,2021,t,0.0,A,rice
+98,Croatia,15,5510,2019,t,803270.0,A,wheat
+98,Croatia,15,5510,2020,t,867530.0,A,wheat
+98,Croatia,15,5510,2021,t,986930.0,A,wheat
+49,Cuba,56,5510,2019,t,307000.0,A,maize
+49,Cuba,56,5510,2020,t,257216.4,A,maize
+49,Cuba,56,5510,2021,t,238721.0,A,maize
+49,Cuba,27,5510,2019,t,391842.0,A,rice
+49,Cuba,27,5510,2020,t,266595.1,A,rice
+49,Cuba,27,5510,2021,t,225786.0,A,rice
+50,Cyprus,27,5510,2019,t,0.0,A,rice
+50,Cyprus,27,5510,2020,t,0.0,A,rice
+50,Cyprus,27,5510,2021,t,0.0,A,rice
+50,Cyprus,15,5510,2019,t,29470.0,A,wheat
+50,Cyprus,15,5510,2020,t,34650.0,A,wheat
+50,Cyprus,15,5510,2021,t,25930.0,A,wheat
+167,Czechia,56,5510,2019,t,620260.0,A,maize
+167,Czechia,56,5510,2020,t,825500.0,A,maize
+167,Czechia,56,5510,2021,t,988040.0,A,maize
+167,Czechia,27,5510,2019,t,0.0,A,rice
+167,Czechia,27,5510,2020,t,0.0,A,rice
+167,Czechia,27,5510,2021,t,0.0,A,rice
+167,Czechia,15,5510,2019,t,4812160.0,A,wheat
+167,Czechia,15,5510,2020,t,4902410.0,A,wheat
+167,Czechia,15,5510,2021,t,4960930.0,A,wheat
+116,Democratic People's Republic of Korea,56,5510,2019,t,2566571.3,A,maize
+116,Democratic People's Republic of Korea,56,5510,2020,t,2214121.0,A,maize
+116,Democratic People's Republic of Korea,56,5510,2021,t,2300000.0,X,maize
+116,Democratic People's Republic of Korea,27,5510,2019,t,2803713.3,A,rice
+116,Democratic People's Republic of Korea,27,5510,2020,t,2113018.6,A,rice
+116,Democratic People's Republic of Korea,27,5510,2021,t,2100000.0,E,rice
+116,Democratic People's Republic of Korea,15,5510,2019,t,87500.0,E,wheat
+116,Democratic People's Republic of Korea,15,5510,2020,t,89000.0,E,wheat
+116,Democratic People's Republic of Korea,15,5510,2021,t,88250.0,E,wheat
+250,Democratic Republic of the Congo,56,5510,2019,t,2138962.0,A,maize
+250,Democratic Republic of the Congo,56,5510,2020,t,2186150.0,A,maize
+250,Democratic Republic of the Congo,56,5510,2021,t,2243379.0,A,maize
+250,Democratic Republic of the Congo,27,5510,2019,t,1378846.0,A,rice
+250,Democratic Republic of the Congo,27,5510,2020,t,1476290.0,A,rice
+250,Democratic Republic of the Congo,27,5510,2021,t,1580620.0,A,rice
+250,Democratic Republic of the Congo,15,5510,2019,t,10042.21,I,wheat
+250,Democratic Republic of the Congo,15,5510,2020,t,9000.0,X,wheat
+250,Democratic Republic of the Congo,15,5510,2021,t,9000.0,X,wheat
+54,Denmark,56,5510,2019,t,40820.0,A,maize
+54,Denmark,56,5510,2020,t,38740.0,A,maize
+54,Denmark,56,5510,2021,t,45270.0,A,maize
+54,Denmark,27,5510,2019,t,0.0,A,rice
+54,Denmark,27,5510,2020,t,0.0,A,rice
+54,Denmark,27,5510,2021,t,0.0,A,rice
+54,Denmark,15,5510,2019,t,4642090.0,A,wheat
+54,Denmark,15,5510,2020,t,4070410.0,A,wheat
+54,Denmark,15,5510,2021,t,4047090.0,A,wheat
+72,Djibouti,56,5510,2019,t,16.77,I,maize
+72,Djibouti,56,5510,2020,t,16.87,I,maize
+72,Djibouti,56,5510,2021,t,17.15,I,maize
+55,Dominica,56,5510,2019,t,191.38,I,maize
+55,Dominica,56,5510,2020,t,192.3,I,maize
+55,Dominica,56,5510,2021,t,193.31,I,maize
+56,Dominican Republic,56,5510,2019,t,49840.33,A,maize
+56,Dominican Republic,56,5510,2020,t,51130.57,A,maize
+56,Dominican Republic,56,5510,2021,t,54725.12,A,maize
+56,Dominican Republic,27,5510,2019,t,919464.0,A,rice
+56,Dominican Republic,27,5510,2020,t,934754.0,A,rice
+56,Dominican Republic,27,5510,2021,t,1006394.0,A,rice
+58,Ecuador,56,5510,2019,t,1479769.89,A,maize
+58,Ecuador,56,5510,2020,t,1304884.0,A,maize
+58,Ecuador,56,5510,2021,t,1699369.61,A,maize
+58,Ecuador,27,5510,2019,t,882400.0,A,rice
+58,Ecuador,27,5510,2020,t,1072400.0,A,rice
+58,Ecuador,27,5510,2021,t,1207000.0,A,rice
+58,Ecuador,15,5510,2019,t,5073.39,A,wheat
+58,Ecuador,15,5510,2020,t,14647.0,A,wheat
+58,Ecuador,15,5510,2021,t,10898.38,A,wheat
+59,Egypt,56,5510,2019,t,7593140.0,A,maize
+59,Egypt,56,5510,2020,t,7593175.0,A,maize
+59,Egypt,56,5510,2021,t,8035715.0,A,maize
+59,Egypt,27,5510,2019,t,4804296.0,A,rice
+59,Egypt,27,5510,2020,t,4804000.0,A,rice
+59,Egypt,27,5510,2021,t,4241894.0,A,rice
+59,Egypt,15,5510,2019,t,8558807.0,A,wheat
+59,Egypt,15,5510,2020,t,9101785.0,A,wheat
+59,Egypt,15,5510,2021,t,9842410.95,A,wheat
+60,El Salvador,56,5510,2019,t,785991.0,A,maize
+60,El Salvador,56,5510,2020,t,780729.73,A,maize
+60,El Salvador,56,5510,2021,t,836714.56,A,maize
+60,El Salvador,27,5510,2019,t,27603.0,A,rice
+60,El Salvador,27,5510,2020,t,23497.42,A,rice
+60,El Salvador,27,5510,2021,t,19145.98,A,rice
+178,Eritrea,56,5510,2019,t,20000.0,X,maize
+178,Eritrea,56,5510,2020,t,20000.0,X,maize
+178,Eritrea,56,5510,2021,t,20000.0,X,maize
+178,Eritrea,15,5510,2019,t,25000.0,X,wheat
+178,Eritrea,15,5510,2020,t,25000.0,X,wheat
+178,Eritrea,15,5510,2021,t,25000.0,X,wheat
+63,Estonia,56,5510,2019,t,0.0,A,maize
+63,Estonia,56,5510,2020,t,0.0,A,maize
+63,Estonia,56,5510,2021,t,0.0,A,maize
+63,Estonia,27,5510,2019,t,0.0,A,rice
+63,Estonia,27,5510,2020,t,0.0,A,rice
+63,Estonia,27,5510,2021,t,0.0,A,rice
+63,Estonia,15,5510,2019,t,846580.0,A,wheat
+63,Estonia,15,5510,2020,t,840520.0,A,wheat
+63,Estonia,15,5510,2021,t,736270.0,A,wheat
+209,Eswatini,56,5510,2019,t,95000.0,X,maize
+209,Eswatini,56,5510,2020,t,87000.0,X,maize
+209,Eswatini,56,5510,2021,t,100000.0,X,maize
+209,Eswatini,27,5510,2019,t,800.0,A,rice
+209,Eswatini,27,5510,2020,t,1000.0,X,rice
+209,Eswatini,27,5510,2021,t,1000.0,X,rice
+209,Eswatini,15,5510,2019,t,714.65,I,wheat
+209,Eswatini,15,5510,2020,t,719.99,I,wheat
+209,Eswatini,15,5510,2021,t,724.34,I,wheat
+238,Ethiopia,56,5510,2019,t,11555370.0,E,maize
+238,Ethiopia,56,5510,2020,t,10945980.0,E,maize
+238,Ethiopia,56,5510,2021,t,11737527.72,A,maize
+238,Ethiopia,27,5510,2019,t,181250.0,E,rice
+238,Ethiopia,27,5510,2020,t,268223.0,A,rice
+238,Ethiopia,27,5510,2021,t,278272.75,A,rice
+238,Ethiopia,15,5510,2019,t,5515070.0,E,wheat
+238,Ethiopia,15,5510,2020,t,5810450.0,E,wheat
+238,Ethiopia,15,5510,2021,t,6232978.27,A,wheat
+66,Fiji,56,5510,2019,t,1400.0,A,maize
+66,Fiji,56,5510,2020,t,1703.7,A,maize
+66,Fiji,56,5510,2021,t,1438.0,A,maize
+66,Fiji,27,5510,2019,t,6589.15,A,rice
+66,Fiji,27,5510,2020,t,8846.96,A,rice
+66,Fiji,27,5510,2021,t,10367.75,A,rice
+67,Finland,56,5510,2020,t,0.0,A,maize
+67,Finland,56,5510,2021,t,0.0,A,maize
+67,Finland,27,5510,2019,t,0.0,A,rice
+67,Finland,27,5510,2020,t,0.0,A,rice
+67,Finland,27,5510,2021,t,0.0,A,rice
+67,Finland,15,5510,2019,t,914180.0,A,wheat
+67,Finland,15,5510,2020,t,686620.0,A,wheat
+67,Finland,15,5510,2021,t,687160.0,A,wheat
+68,France,56,5510,2019,t,12845020.0,A,maize
+68,France,56,5510,2020,t,13726410.0,A,maize
+68,France,56,5510,2021,t,15358290.0,A,maize
+68,France,27,5510,2019,t,82570.0,A,rice
+68,France,27,5510,2020,t,75460.0,A,rice
+68,France,27,5510,2021,t,62340.0,A,rice
+68,France,15,5510,2019,t,40604960.0,A,wheat
+68,France,15,5510,2020,t,30181140.0,A,wheat
+68,France,15,5510,2021,t,36559450.0,A,wheat
+74,Gabon,56,5510,2019,t,45900.84,I,maize
+74,Gabon,56,5510,2020,t,46271.71,I,maize
+74,Gabon,56,5510,2021,t,45864.61,E,maize
+74,Gabon,27,5510,2019,t,1726.55,E,rice
+74,Gabon,27,5510,2020,t,1788.57,I,rice
+74,Gabon,27,5510,2021,t,1758.41,E,rice
+75,Gambia,56,5510,2019,t,16088.1,A,maize
+75,Gambia,56,5510,2020,t,17363.0,A,maize
+75,Gambia,56,5510,2021,t,27895.0,A,maize
+75,Gambia,27,5510,2019,t,31900.0,A,rice
+75,Gambia,27,5510,2020,t,40288.0,A,rice
+75,Gambia,27,5510,2021,t,40173.0,A,rice
+73,Georgia,56,5510,2019,t,207100.0,A,maize
+73,Georgia,56,5510,2020,t,255000.0,A,maize
+73,Georgia,56,5510,2021,t,233000.0,A,maize
+73,Georgia,15,5510,2019,t,100600.0,A,wheat
+73,Georgia,15,5510,2020,t,102400.0,A,wheat
+73,Georgia,15,5510,2021,t,135900.0,A,wheat
+79,Germany,56,5510,2019,t,3664800.0,A,maize
+79,Germany,56,5510,2020,t,4020000.0,A,maize
+79,Germany,56,5510,2021,t,4462400.0,A,maize
+79,Germany,27,5510,2019,t,0.0,A,rice
+79,Germany,27,5510,2020,t,0.0,A,rice
+79,Germany,27,5510,2021,t,0.0,A,rice
+79,Germany,15,5510,2019,t,23062600.0,A,wheat
+79,Germany,15,5510,2020,t,22172100.0,A,wheat
+79,Germany,15,5510,2021,t,21459200.0,A,wheat
+81,Ghana,56,5510,2019,t,2911000.0,A,maize
+81,Ghana,56,5510,2020,t,3071000.0,A,maize
+81,Ghana,56,5510,2021,t,3203000.0,A,maize
+81,Ghana,27,5510,2019,t,925000.0,A,rice
+81,Ghana,27,5510,2020,t,973000.0,A,rice
+81,Ghana,27,5510,2021,t,1143000.0,A,rice
+84,Greece,56,5510,2019,t,1233620.0,A,maize
+84,Greece,56,5510,2020,t,1178050.0,A,maize
+84,Greece,56,5510,2021,t,1350250.0,A,maize
+84,Greece,27,5510,2019,t,220930.0,A,rice
+84,Greece,27,5510,2020,t,287410.0,A,rice
+84,Greece,27,5510,2021,t,245340.0,A,rice
+84,Greece,15,5510,2019,t,979220.0,A,wheat
+84,Greece,15,5510,2020,t,1095150.0,A,wheat
+84,Greece,15,5510,2021,t,1159190.0,A,wheat
+86,Grenada,56,5510,2019,t,384.35,I,maize
+86,Grenada,56,5510,2020,t,384.24,I,maize
+86,Grenada,56,5510,2021,t,386.82,I,maize
+89,Guatemala,56,5510,2019,t,1854172.0,A,maize
+89,Guatemala,56,5510,2020,t,1972290.0,A,maize
+89,Guatemala,56,5510,2021,t,2061261.0,A,maize
+89,Guatemala,27,5510,2019,t,22776.0,A,rice
+89,Guatemala,27,5510,2020,t,23583.0,A,rice
+89,Guatemala,27,5510,2021,t,24143.0,A,rice
+89,Guatemala,15,5510,2019,t,164.0,A,wheat
+89,Guatemala,15,5510,2020,t,239.31,I,wheat
+89,Guatemala,15,5510,2021,t,397.19,I,wheat
+90,Guinea,56,5510,2019,t,773452.0,A,maize
+90,Guinea,56,5510,2020,t,792509.0,A,maize
+90,Guinea,56,5510,2021,t,798327.0,A,maize
+90,Guinea,27,5510,2019,t,2385929.0,A,rice
+90,Guinea,27,5510,2020,t,2459015.0,A,rice
+90,Guinea,27,5510,2021,t,2839900.0,A,rice
+175,Guinea-Bissau,56,5510,2019,t,9678.0,A,maize
+175,Guinea-Bissau,56,5510,2020,t,13470.0,A,maize
+175,Guinea-Bissau,56,5510,2021,t,16971.0,A,maize
+175,Guinea-Bissau,27,5510,2019,t,187000.0,A,rice
+175,Guinea-Bissau,27,5510,2020,t,198142.0,A,rice
+175,Guinea-Bissau,27,5510,2021,t,213918.0,A,rice
+91,Guyana,56,5510,2019,t,4000.0,X,maize
+91,Guyana,56,5510,2020,t,4000.0,X,maize
+91,Guyana,56,5510,2021,t,4000.0,X,maize
+91,Guyana,27,5510,2019,t,1049900.0,A,rice
+91,Guyana,27,5510,2020,t,1057600.0,A,rice
+91,Guyana,27,5510,2021,t,860000.0,A,rice
+93,Haiti,56,5510,2019,t,194597.0,A,maize
+93,Haiti,56,5510,2020,t,131132.0,A,maize
+93,Haiti,56,5510,2021,t,200000.0,X,maize
+93,Haiti,27,5510,2019,t,186087.0,A,rice
+93,Haiti,27,5510,2020,t,159306.0,A,rice
+93,Haiti,27,5510,2021,t,155000.0,X,rice
+95,Honduras,56,5510,2019,t,589020.43,A,maize
+95,Honduras,56,5510,2020,t,666798.77,A,maize
+95,Honduras,56,5510,2021,t,673472.07,A,maize
+95,Honduras,27,5510,2019,t,56522.76,A,rice
+95,Honduras,27,5510,2020,t,65634.28,A,rice
+95,Honduras,27,5510,2021,t,53818.8,A,rice
+95,Honduras,15,5510,2019,t,1256.19,I,wheat
+95,Honduras,15,5510,2020,t,1269.11,I,wheat
+95,Honduras,15,5510,2021,t,1292.28,I,wheat
+97,Hungary,56,5510,2019,t,8229690.0,A,maize
+97,Hungary,56,5510,2020,t,8365430.0,A,maize
+97,Hungary,56,5510,2021,t,6424630.0,A,maize
+97,Hungary,27,5510,2019,t,11030.0,A,rice
+97,Hungary,27,5510,2020,t,11740.0,A,rice
+97,Hungary,27,5510,2021,t,9520.0,A,rice
+97,Hungary,15,5510,2019,t,5377710.0,A,wheat
+97,Hungary,15,5510,2020,t,5121480.0,A,wheat
+97,Hungary,15,5510,2021,t,5290140.0,A,wheat
+100,India,56,5510,2019,t,27730830.78,A,maize
+100,India,56,5510,2020,t,30891725.28,A,maize
+100,India,56,5510,2021,t,32772407.24,A,maize
+100,India,27,5510,2019,t,175071504.27,A,rice
+100,India,27,5510,2020,t,182702924.12,A,rice
+100,India,27,5510,2021,t,195241449.38,A,rice
+100,India,15,5510,2019,t,103596230.0,A,wheat
+100,India,15,5510,2020,t,107860510.0,A,wheat
+100,India,15,5510,2021,t,109586500.0,A,wheat
+101,Indonesia,56,5510,2019,t,19650000.0,A,maize
+101,Indonesia,56,5510,2020,t,12928941.0,A,maize
+101,Indonesia,56,5510,2021,t,13414922.0,A,maize
+101,Indonesia,27,5510,2019,t,54604033.0,A,rice
+101,Indonesia,27,5510,2020,t,54649202.24,A,rice
+101,Indonesia,27,5510,2021,t,54415294.22,A,rice
+102,Iran (Islamic Republic of),56,5510,2019,t,649747.79,I,maize
+102,Iran (Islamic Republic of),56,5510,2020,t,563635.92,I,maize
+102,Iran (Islamic Republic of),56,5510,2021,t,437878.95,A,maize
+102,Iran (Islamic Republic of),27,5510,2019,t,4422300.0,A,rice
+102,Iran (Islamic Republic of),27,5510,2020,t,4560700.0,A,rice
+102,Iran (Islamic Republic of),27,5510,2021,t,3032900.0,A,rice
+102,Iran (Islamic Republic of),15,5510,2019,t,13715300.0,A,wheat
+102,Iran (Islamic Republic of),15,5510,2020,t,13540500.0,A,wheat
+102,Iran (Islamic Republic of),15,5510,2021,t,11132000.0,A,wheat
+103,Iraq,56,5510,2019,t,473064.0,A,maize
+103,Iraq,56,5510,2020,t,419345.0,A,maize
+103,Iraq,56,5510,2021,t,374400.0,A,maize
+103,Iraq,27,5510,2019,t,574705.0,A,rice
+103,Iraq,27,5510,2020,t,464159.0,A,rice
+103,Iraq,27,5510,2021,t,422463.0,A,rice
+103,Iraq,15,5510,2019,t,4343473.0,A,wheat
+103,Iraq,15,5510,2020,t,6238392.0,A,wheat
+103,Iraq,15,5510,2021,t,4233714.0,A,wheat
+104,Ireland,56,5510,2019,t,0.0,A,maize
+104,Ireland,56,5510,2020,t,0.0,A,maize
+104,Ireland,56,5510,2021,t,0.0,A,maize
+104,Ireland,27,5510,2019,t,0.0,A,rice
+104,Ireland,27,5510,2020,t,0.0,A,rice
+104,Ireland,27,5510,2021,t,0.0,A,rice
+104,Ireland,15,5510,2019,t,595360.0,A,wheat
+104,Ireland,15,5510,2020,t,364920.0,A,wheat
+104,Ireland,15,5510,2021,t,628080.0,A,wheat
+105,Israel,56,5510,2019,t,77801.0,A,maize
+105,Israel,56,5510,2020,t,74477.0,A,maize
+105,Israel,56,5510,2021,t,68291.0,A,maize
+105,Israel,15,5510,2019,t,84750.0,A,wheat
+105,Israel,15,5510,2020,t,116691.0,A,wheat
+105,Israel,15,5510,2021,t,150000.0,A,wheat
+106,Italy,56,5510,2019,t,6279120.0,A,maize
+106,Italy,56,5510,2020,t,6793130.0,A,maize
+106,Italy,56,5510,2021,t,6079960.0,A,maize
+106,Italy,27,5510,2019,t,1492620.0,A,rice
+106,Italy,27,5510,2020,t,1507490.0,A,rice
+106,Italy,27,5510,2021,t,1459310.0,A,rice
+106,Italy,15,5510,2019,t,6739470.0,A,wheat
+106,Italy,15,5510,2020,t,6716180.0,A,wheat
+106,Italy,15,5510,2021,t,7294570.0,A,wheat
+109,Jamaica,56,5510,2019,t,2058.0,A,maize
+109,Jamaica,56,5510,2020,t,2018.0,A,maize
+109,Jamaica,56,5510,2021,t,2122.0,A,maize
+109,Jamaica,27,5510,2019,t,1.0,A,rice
+109,Jamaica,27,5510,2020,t,0.0,A,rice
+109,Jamaica,27,5510,2021,t,0.0,A,rice
+110,Japan,56,5510,2019,t,168.68,E,maize
+110,Japan,56,5510,2020,t,171.7,I,maize
+110,Japan,56,5510,2021,t,167.67,E,maize
+110,Japan,27,5510,2019,t,10540100.0,A,rice
+110,Japan,27,5510,2020,t,10476100.0,A,rice
+110,Japan,27,5510,2021,t,10616200.0,A,rice
+110,Japan,15,5510,2019,t,1037000.0,A,wheat
+110,Japan,15,5510,2020,t,949300.0,A,wheat
+110,Japan,15,5510,2021,t,1097000.0,A,wheat
+112,Jordan,56,5510,2019,t,0.0,E,maize
+112,Jordan,56,5510,2020,t,0.0,A,maize
+112,Jordan,56,5510,2021,t,0.0,A,maize
+112,Jordan,15,5510,2019,t,26361.0,A,wheat
+112,Jordan,15,5510,2020,t,25749.0,A,wheat
+112,Jordan,15,5510,2021,t,25806.0,A,wheat
+108,Kazakhstan,56,5510,2019,t,895978.15,A,maize
+108,Kazakhstan,56,5510,2020,t,958106.45,A,maize
+108,Kazakhstan,56,5510,2021,t,1129508.48,A,maize
+108,Kazakhstan,27,5510,2019,t,560667.72,A,rice
+108,Kazakhstan,27,5510,2020,t,556774.77,A,rice
+108,Kazakhstan,27,5510,2021,t,503771.3,A,rice
+108,Kazakhstan,15,5510,2019,t,11451648.71,A,wheat
+108,Kazakhstan,15,5510,2020,t,14257950.14,A,wheat
+108,Kazakhstan,15,5510,2021,t,11814123.97,A,wheat
+114,Kenya,56,5510,2019,t,3582000.0,A,maize
+114,Kenya,56,5510,2020,t,3789000.0,A,maize
+114,Kenya,56,5510,2021,t,3304430.0,A,maize
+114,Kenya,27,5510,2019,t,160585.0,A,rice
+114,Kenya,27,5510,2020,t,180890.0,A,rice
+114,Kenya,27,5510,2021,t,186000.0,A,rice
+114,Kenya,15,5510,2019,t,366200.0,A,wheat
+114,Kenya,15,5510,2020,t,404700.0,A,wheat
+114,Kenya,15,5510,2021,t,349102.0,A,wheat
+118,Kuwait,56,5510,2019,t,25792.0,A,maize
+118,Kuwait,56,5510,2020,t,25792.0,A,maize
+118,Kuwait,56,5510,2021,t,20020.0,A,maize
+118,Kuwait,15,5510,2019,t,57.0,A,wheat
+118,Kuwait,15,5510,2020,t,70.0,A,wheat
+118,Kuwait,15,5510,2021,t,40.0,A,wheat
+113,Kyrgyzstan,56,5510,2019,t,711786.4,A,maize
+113,Kyrgyzstan,56,5510,2020,t,714086.4,A,maize
+113,Kyrgyzstan,56,5510,2021,t,691139.0,A,maize
+113,Kyrgyzstan,27,5510,2019,t,41219.1,A,rice
+113,Kyrgyzstan,27,5510,2020,t,44473.6,A,rice
+113,Kyrgyzstan,27,5510,2021,t,46338.0,A,rice
+113,Kyrgyzstan,15,5510,2019,t,601216.2,A,wheat
+113,Kyrgyzstan,15,5510,2020,t,629051.5,A,wheat
+113,Kyrgyzstan,15,5510,2021,t,362711.0,A,wheat
+120,Lao People's Democratic Republic,56,5510,2019,t,793625.0,A,maize
+120,Lao People's Democratic Republic,56,5510,2020,t,683625.0,A,maize
+120,Lao People's Democratic Republic,56,5510,2021,t,535257.0,A,maize
+120,Lao People's Democratic Republic,27,5510,2019,t,3534500.0,A,rice
+120,Lao People's Democratic Republic,27,5510,2020,t,3519100.0,A,rice
+120,Lao People's Democratic Republic,27,5510,2021,t,3660550.0,A,rice
+119,Latvia,56,5510,2019,t,0.0,A,maize
+119,Latvia,56,5510,2020,t,0.0,A,maize
+119,Latvia,56,5510,2021,t,0.0,A,maize
+119,Latvia,27,5510,2019,t,0.0,A,rice
+119,Latvia,27,5510,2020,t,0.0,A,rice
+119,Latvia,27,5510,2021,t,0.0,A,rice
+119,Latvia,15,5510,2019,t,2371000.0,A,wheat
+119,Latvia,15,5510,2020,t,2659600.0,A,wheat
+119,Latvia,15,5510,2021,t,2407700.0,A,wheat
+121,Lebanon,56,5510,2019,t,3000.0,X,maize
+121,Lebanon,56,5510,2020,t,3000.0,X,maize
+121,Lebanon,56,5510,2021,t,3000.0,X,maize
+121,Lebanon,15,5510,2019,t,102679.0,X,wheat
+121,Lebanon,15,5510,2020,t,147508.0,X,wheat
+121,Lebanon,15,5510,2021,t,150232.0,X,wheat
+122,Lesotho,56,5510,2019,t,24621.0,A,maize
+122,Lesotho,56,5510,2020,t,21782.0,A,maize
+122,Lesotho,56,5510,2021,t,88553.0,A,maize
+122,Lesotho,15,5510,2019,t,1432.0,A,wheat
+122,Lesotho,15,5510,2020,t,2004.0,A,wheat
+122,Lesotho,15,5510,2021,t,2395.0,A,wheat
+123,Liberia,27,5510,2019,t,276400.0,A,rice
+123,Liberia,27,5510,2020,t,279000.0,A,rice
+123,Liberia,27,5510,2021,t,255600.0,A,rice
+124,Libya,56,5510,2019,t,3610.0,A,maize
+124,Libya,56,5510,2020,t,3411.0,A,maize
+124,Libya,56,5510,2021,t,3452.0,A,maize
+124,Libya,15,5510,2019,t,140000.0,A,wheat
+124,Libya,15,5510,2020,t,130000.0,A,wheat
+124,Libya,15,5510,2021,t,130000.0,A,wheat
+126,Lithuania,56,5510,2019,t,97970.0,A,maize
+126,Lithuania,56,5510,2020,t,141690.0,A,maize
+126,Lithuania,56,5510,2021,t,104680.0,A,maize
+126,Lithuania,27,5510,2019,t,0.0,A,rice
+126,Lithuania,27,5510,2020,t,0.0,A,rice
+126,Lithuania,27,5510,2021,t,0.0,A,rice
+126,Lithuania,15,5510,2019,t,3843850.0,A,wheat
+126,Lithuania,15,5510,2020,t,4818750.0,A,wheat
+126,Lithuania,15,5510,2021,t,4248850.0,A,wheat
+256,Luxembourg,56,5510,2019,t,660.0,A,maize
+256,Luxembourg,56,5510,2020,t,660.0,A,maize
+256,Luxembourg,56,5510,2021,t,460.0,A,maize
+256,Luxembourg,27,5510,2019,t,0.0,A,rice
+256,Luxembourg,27,5510,2020,t,0.0,A,rice
+256,Luxembourg,27,5510,2021,t,0.0,A,rice
+256,Luxembourg,15,5510,2019,t,82260.0,A,wheat
+256,Luxembourg,15,5510,2020,t,72400.0,A,wheat
+256,Luxembourg,15,5510,2021,t,76140.0,A,wheat
+129,Madagascar,56,5510,2019,t,219220.0,A,maize
+129,Madagascar,56,5510,2020,t,224883.0,A,maize
+129,Madagascar,56,5510,2021,t,232026.0,A,maize
+129,Madagascar,27,5510,2019,t,3910629.0,A,rice
+129,Madagascar,27,5510,2020,t,4227927.0,A,rice
+129,Madagascar,27,5510,2021,t,4570673.0,A,rice
+129,Madagascar,15,5510,2019,t,5000.0,X,wheat
+129,Madagascar,15,5510,2020,t,1000.0,X,wheat
+129,Madagascar,15,5510,2021,t,1000.0,X,wheat
+130,Malawi,56,5510,2019,t,3391924.0,A,maize
+130,Malawi,56,5510,2020,t,3691866.0,A,maize
+130,Malawi,56,5510,2021,t,4581000.0,A,maize
+130,Malawi,27,5510,2019,t,132728.0,A,rice
+130,Malawi,27,5510,2020,t,145445.5,A,rice
+130,Malawi,27,5510,2021,t,155000.0,A,rice
+130,Malawi,15,5510,2019,t,566.0,A,wheat
+130,Malawi,15,5510,2020,t,697.0,A,wheat
+130,Malawi,15,5510,2021,t,302.0,A,wheat
+131,Malaysia,56,5510,2019,t,,M,maize
+131,Malaysia,56,5510,2020,t,,M,maize
+131,Malaysia,56,5510,2021,t,473.8,A,maize
+131,Malaysia,27,5510,2019,t,2352870.0,A,rice
+131,Malaysia,27,5510,2020,t,2356391.9,A,rice
+131,Malaysia,27,5510,2021,t,2441597.0,A,rice
+132,Maldives,56,5510,2019,t,146.55,E,maize
+132,Maldives,56,5510,2020,t,146.59,E,maize
+132,Maldives,56,5510,2021,t,147.89,E,maize
+133,Mali,56,5510,2019,t,3816536.0,A,maize
+133,Mali,56,5510,2020,t,3516865.0,A,maize
+133,Mali,56,5510,2021,t,3603000.0,A,maize
+133,Mali,27,5510,2019,t,3196336.0,A,rice
+133,Mali,27,5510,2020,t,3010027.0,A,rice
+133,Mali,27,5510,2021,t,2420245.0,A,rice
+133,Mali,15,5510,2019,t,8226.0,A,wheat
+133,Mali,15,5510,2020,t,37124.0,A,wheat
+133,Mali,15,5510,2021,t,21000.0,A,wheat
+134,Malta,56,5510,2019,t,0.0,A,maize
+134,Malta,56,5510,2020,t,0.0,A,maize
+134,Malta,56,5510,2021,t,0.0,A,maize
+134,Malta,27,5510,2019,t,0.0,A,rice
+134,Malta,27,5510,2020,t,0.0,A,rice
+134,Malta,27,5510,2021,t,0.0,A,rice
+134,Malta,15,5510,2019,t,0.0,A,wheat
+134,Malta,15,5510,2020,t,0.0,A,wheat
+134,Malta,15,5510,2021,t,0.0,A,wheat
+136,Mauritania,56,5510,2019,t,17232.0,A,maize
+136,Mauritania,56,5510,2020,t,15000.0,X,maize
+136,Mauritania,56,5510,2021,t,12000.0,X,maize
+136,Mauritania,27,5510,2019,t,255500.0,A,rice
+136,Mauritania,27,5510,2020,t,291300.0,A,rice
+136,Mauritania,27,5510,2021,t,428400.0,A,rice
+136,Mauritania,15,5510,2019,t,7378.73,I,wheat
+136,Mauritania,15,5510,2020,t,7270.45,I,wheat
+136,Mauritania,15,5510,2021,t,7000.0,X,wheat
+137,Mauritius,56,5510,2019,t,495.0,A,maize
+137,Mauritius,56,5510,2020,t,778.0,A,maize
+137,Mauritius,56,5510,2021,t,1106.0,A,maize
+137,Mauritius,27,5510,2019,t,21.0,A,rice
+137,Mauritius,27,5510,2020,t,0.0,A,rice
+137,Mauritius,27,5510,2021,t,0.0,A,rice
+138,Mexico,56,5510,2019,t,27228242.42,A,maize
+138,Mexico,56,5510,2020,t,27424527.55,A,maize
+138,Mexico,56,5510,2021,t,27503477.82,A,maize
+138,Mexico,27,5510,2019,t,245217.41,A,rice
+138,Mexico,27,5510,2020,t,295337.84,A,rice
+138,Mexico,27,5510,2021,t,257041.44,A,rice
+138,Mexico,15,5510,2019,t,3244062.03,A,wheat
+138,Mexico,15,5510,2020,t,2986689.24,A,wheat
+138,Mexico,15,5510,2021,t,3283613.73,A,wheat
+145,Micronesia (Federated States of),56,5510,2019,t,91.73,I,maize
+145,Micronesia (Federated States of),56,5510,2020,t,90.02,E,maize
+145,Micronesia (Federated States of),56,5510,2021,t,90.56,E,maize
+145,Micronesia (Federated States of),27,5510,2019,t,183.82,I,rice
+145,Micronesia (Federated States of),27,5510,2020,t,180.7,E,rice
+145,Micronesia (Federated States of),27,5510,2021,t,181.8,E,rice
+141,Mongolia,15,5510,2019,t,411414.78,A,wheat
+141,Mongolia,15,5510,2020,t,406129.13,A,wheat
+141,Mongolia,15,5510,2021,t,566273.03,A,wheat
+273,Montenegro,56,5510,2019,t,2773.0,A,maize
+273,Montenegro,56,5510,2020,t,2547.0,A,maize
+273,Montenegro,56,5510,2021,t,2631.0,A,maize
+273,Montenegro,15,5510,2019,t,2147.0,A,wheat
+273,Montenegro,15,5510,2020,t,2239.0,A,wheat
+273,Montenegro,15,5510,2021,t,2055.0,A,wheat
+143,Morocco,56,5510,2019,t,40490.8,A,maize
+143,Morocco,56,5510,2020,t,29887.8,A,maize
+143,Morocco,56,5510,2021,t,48637.3,A,maize
+143,Morocco,27,5510,2019,t,64598.1,A,rice
+143,Morocco,27,5510,2020,t,65700.0,A,rice
+143,Morocco,27,5510,2021,t,50900.7,A,rice
+143,Morocco,15,5510,2019,t,4025302.52,A,wheat
+143,Morocco,15,5510,2020,t,2561897.5,A,wheat
+143,Morocco,15,5510,2021,t,7543847.9,A,wheat
+144,Mozambique,56,5510,2019,t,1451686.0,A,maize
+144,Mozambique,56,5510,2020,t,1632321.0,A,maize
+144,Mozambique,56,5510,2021,t,1824281.0,A,maize
+144,Mozambique,27,5510,2019,t,179836.0,A,rice
+144,Mozambique,27,5510,2020,t,175322.0,A,rice
+144,Mozambique,27,5510,2021,t,207821.0,A,rice
+144,Mozambique,15,5510,2019,t,18000.0,X,wheat
+144,Mozambique,15,5510,2020,t,15000.0,X,wheat
+144,Mozambique,15,5510,2021,t,15000.0,X,wheat
+28,Myanmar,56,5510,2019,t,1985765.0,A,maize
+28,Myanmar,56,5510,2020,t,2072482.0,A,maize
+28,Myanmar,56,5510,2021,t,2274200.0,A,maize
+28,Myanmar,27,5510,2019,t,26691400.0,A,rice
+28,Myanmar,27,5510,2020,t,26399600.0,A,rice
+28,Myanmar,27,5510,2021,t,27438300.0,A,rice
+28,Myanmar,15,5510,2019,t,110663.0,A,wheat
+28,Myanmar,15,5510,2020,t,105457.0,A,wheat
+28,Myanmar,15,5510,2021,t,99607.0,A,wheat
+147,Namibia,56,5510,2019,t,45000.0,A,maize
+147,Namibia,56,5510,2020,t,60142.0,A,maize
+147,Namibia,56,5510,2021,t,78127.0,A,maize
+147,Namibia,15,5510,2019,t,6100.0,A,wheat
+147,Namibia,15,5510,2020,t,11498.0,A,wheat
+147,Namibia,15,5510,2021,t,11498.0,A,wheat
+149,Nepal,56,5510,2019,t,2653243.0,A,maize
+149,Nepal,56,5510,2020,t,2835674.0,A,maize
+149,Nepal,56,5510,2021,t,2997733.0,A,maize
+149,Nepal,27,5510,2019,t,5550878.0,A,rice
+149,Nepal,27,5510,2020,t,5621710.0,A,rice
+149,Nepal,27,5510,2021,t,5130625.0,A,rice
+149,Nepal,15,5510,2019,t,2005665.0,A,wheat
+149,Nepal,15,5510,2020,t,2185289.0,A,wheat
+149,Nepal,15,5510,2021,t,2127276.0,A,wheat
+150,Netherlands (Kingdom of the),56,5510,2019,t,148300.0,A,maize
+150,Netherlands (Kingdom of the),56,5510,2020,t,165790.0,A,maize
+150,Netherlands (Kingdom of the),56,5510,2021,t,171420.0,A,maize
+150,Netherlands (Kingdom of the),27,5510,2019,t,0.0,A,rice
+150,Netherlands (Kingdom of the),27,5510,2020,t,0.0,A,rice
+150,Netherlands (Kingdom of the),27,5510,2021,t,0.0,A,rice
+150,Netherlands (Kingdom of the),15,5510,2019,t,1130530.0,A,wheat
+150,Netherlands (Kingdom of the),15,5510,2020,t,931830.0,A,wheat
+150,Netherlands (Kingdom of the),15,5510,2021,t,947250.0,A,wheat
+153,New Caledonia,56,5510,2019,t,8842.0,A,maize
+153,New Caledonia,56,5510,2020,t,10071.0,A,maize
+153,New Caledonia,56,5510,2021,t,7417.0,A,maize
+153,New Caledonia,15,5510,2019,t,109.0,A,wheat
+153,New Caledonia,15,5510,2020,t,53.6,A,wheat
+153,New Caledonia,15,5510,2021,t,84.5,A,wheat
+156,New Zealand,56,5510,2019,t,195955.0,A,maize
+156,New Zealand,56,5510,2020,t,190098.0,A,maize
+156,New Zealand,56,5510,2021,t,209281.0,A,maize
+156,New Zealand,15,5510,2019,t,398092.0,A,wheat
+156,New Zealand,15,5510,2020,t,453749.0,A,wheat
+156,New Zealand,15,5510,2021,t,422831.0,A,wheat
+157,Nicaragua,56,5510,2019,t,400146.0,A,maize
+157,Nicaragua,56,5510,2020,t,371148.0,A,maize
+157,Nicaragua,56,5510,2021,t,375726.08,A,maize
+157,Nicaragua,27,5510,2019,t,468319.0,A,rice
+157,Nicaragua,27,5510,2020,t,476992.0,A,rice
+157,Nicaragua,27,5510,2021,t,492028.49,A,rice
+158,Niger,56,5510,2019,t,37900.27,A,maize
+158,Niger,56,5510,2020,t,6419.0,A,maize
+158,Niger,56,5510,2021,t,5681.0,A,maize
+158,Niger,27,5510,2019,t,121760.37,A,rice
+158,Niger,27,5510,2020,t,115000.0,A,rice
+158,Niger,27,5510,2021,t,134000.0,A,rice
+158,Niger,15,5510,2019,t,4919.88,A,wheat
+158,Niger,15,5510,2020,t,5519.8,A,wheat
+158,Niger,15,5510,2021,t,5471.44,A,wheat
+159,Nigeria,56,5510,2019,t,12598945.0,A,maize
+159,Nigeria,56,5510,2020,t,12403300.0,A,maize
+159,Nigeria,56,5510,2021,t,12744450.0,A,maize
+159,Nigeria,27,5510,2019,t,8435510.0,A,rice
+159,Nigeria,27,5510,2020,t,8171800.0,A,rice
+159,Nigeria,27,5510,2021,t,8342000.0,A,rice
+159,Nigeria,15,5510,2019,t,86900.0,A,wheat
+159,Nigeria,15,5510,2020,t,55000.0,X,wheat
+159,Nigeria,15,5510,2021,t,36944.0,A,wheat
+154,North Macedonia,56,5510,2019,t,148058.0,A,maize
+154,North Macedonia,56,5510,2020,t,149685.0,A,maize
+154,North Macedonia,56,5510,2021,t,134036.0,A,maize
+154,North Macedonia,27,5510,2019,t,21278.0,A,rice
+154,North Macedonia,27,5510,2020,t,19518.0,A,rice
+154,North Macedonia,27,5510,2021,t,18962.0,A,rice
+154,North Macedonia,15,5510,2019,t,239916.0,A,wheat
+154,North Macedonia,15,5510,2020,t,246031.0,A,wheat
+154,North Macedonia,15,5510,2021,t,243676.0,A,wheat
+162,Norway,15,5510,2019,t,450100.0,A,wheat
+162,Norway,15,5510,2020,t,322500.0,A,wheat
+162,Norway,15,5510,2021,t,264900.0,A,wheat
+221,Oman,56,5510,2019,t,8916.0,A,maize
+221,Oman,56,5510,2020,t,26755.0,A,maize
+221,Oman,56,5510,2021,t,15545.0,A,maize
+221,Oman,15,5510,2019,t,3615.0,A,wheat
+221,Oman,15,5510,2020,t,2865.0,A,wheat
+221,Oman,15,5510,2021,t,3542.0,A,wheat
+165,Pakistan,56,5510,2019,t,7883003.0,A,maize
+165,Pakistan,56,5510,2020,t,8939785.0,A,maize
+165,Pakistan,56,5510,2021,t,9524531.0,A,maize
+165,Pakistan,27,5510,2019,t,11120483.0,A,rice
+165,Pakistan,27,5510,2020,t,12629514.0,A,rice
+165,Pakistan,27,5510,2021,t,13984009.0,A,rice
+165,Pakistan,15,5510,2019,t,24348983.0,A,wheat
+165,Pakistan,15,5510,2020,t,25247511.0,A,wheat
+165,Pakistan,15,5510,2021,t,27464081.0,A,wheat
+299,Palestine,15,5510,2019,t,34370.0,A,wheat
+299,Palestine,15,5510,2020,t,34370.0,A,wheat
+299,Palestine,15,5510,2021,t,25939.0,A,wheat
+166,Panama,56,5510,2019,t,123065.0,A,maize
+166,Panama,56,5510,2020,t,133115.0,A,maize
+166,Panama,56,5510,2021,t,135425.0,A,maize
+166,Panama,27,5510,2019,t,372245.0,A,rice
+166,Panama,27,5510,2020,t,391600.0,A,rice
+166,Panama,27,5510,2021,t,406370.0,A,rice
+168,Papua New Guinea,56,5510,2019,t,13182.02,I,maize
+168,Papua New Guinea,56,5510,2020,t,12870.7,E,maize
+168,Papua New Guinea,56,5510,2021,t,12886.61,E,maize
+168,Papua New Guinea,27,5510,2019,t,859.76,I,rice
+168,Papua New Guinea,27,5510,2020,t,858.33,I,rice
+168,Papua New Guinea,27,5510,2021,t,878.92,I,rice
+169,Paraguay,56,5510,2019,t,5576900.0,A,maize
+169,Paraguay,56,5510,2020,t,5834593.0,A,maize
+169,Paraguay,56,5510,2021,t,4088093.0,A,maize
+169,Paraguay,27,5510,2019,t,1069200.0,A,rice
+169,Paraguay,27,5510,2020,t,1187768.0,A,rice
+169,Paraguay,27,5510,2021,t,1180600.0,A,rice
+169,Paraguay,15,5510,2019,t,1358000.0,A,wheat
+169,Paraguay,15,5510,2020,t,1302870.0,A,wheat
+169,Paraguay,15,5510,2021,t,927776.0,A,wheat
+170,Peru,56,5510,2019,t,1575955.0,A,maize
+170,Peru,56,5510,2020,t,1448383.0,A,maize
+170,Peru,56,5510,2021,t,1582556.54,A,maize
+170,Peru,27,5510,2019,t,3190969.47,A,rice
+170,Peru,27,5510,2020,t,3434199.0,A,rice
+170,Peru,27,5510,2021,t,3538443.59,A,rice
+170,Peru,15,5510,2019,t,188468.76,A,wheat
+170,Peru,15,5510,2020,t,186835.0,A,wheat
+170,Peru,15,5510,2021,t,203072.79,A,wheat
+171,Philippines,56,5510,2019,t,7978844.55,A,maize
+171,Philippines,56,5510,2020,t,8118545.88,A,maize
+171,Philippines,56,5510,2021,t,8287191.13,A,maize
+171,Philippines,27,5510,2019,t,18814827.29,A,rice
+171,Philippines,27,5510,2020,t,19294855.51,A,rice
+171,Philippines,27,5510,2021,t,19960170.2,A,rice
+173,Poland,56,5510,2019,t,3664550.0,A,maize
+173,Poland,56,5510,2020,t,6694370.0,A,maize
+173,Poland,56,5510,2021,t,7321910.0,A,maize
+173,Poland,27,5510,2019,t,0.0,A,rice
+173,Poland,27,5510,2020,t,0.0,A,rice
+173,Poland,27,5510,2021,t,0.0,A,rice
+173,Poland,15,5510,2019,t,10807490.0,A,wheat
+173,Poland,15,5510,2020,t,12515060.0,A,wheat
+173,Poland,15,5510,2021,t,11893550.0,A,wheat
+174,Portugal,56,5510,2019,t,755130.0,A,maize
+174,Portugal,56,5510,2020,t,682090.0,A,maize
+174,Portugal,56,5510,2021,t,752490.0,A,maize
+174,Portugal,27,5510,2019,t,161500.0,A,rice
+174,Portugal,27,5510,2020,t,132790.0,A,rice
+174,Portugal,27,5510,2021,t,175900.0,A,rice
+174,Portugal,15,5510,2019,t,77070.0,A,wheat
+174,Portugal,15,5510,2020,t,83500.0,A,wheat
+174,Portugal,15,5510,2021,t,69440.0,A,wheat
+177,Puerto Rico,56,5510,2019,t,72.81,I,maize
+177,Puerto Rico,56,5510,2020,t,145.89,I,maize
+177,Puerto Rico,56,5510,2021,t,215.01,I,maize
+177,Puerto Rico,27,5510,2019,t,1835.18,I,rice
+177,Puerto Rico,27,5510,2020,t,2283.14,I,rice
+177,Puerto Rico,27,5510,2021,t,2731.86,I,rice
+179,Qatar,56,5510,2019,t,619.0,A,maize
+179,Qatar,56,5510,2020,t,947.0,A,maize
+179,Qatar,56,5510,2021,t,2809.0,A,maize
+179,Qatar,15,5510,2019,t,1.4,A,wheat
+179,Qatar,15,5510,2020,t,2.3,A,wheat
+179,Qatar,15,5510,2021,t,252.0,A,wheat
+117,Republic of Korea,56,5510,2019,t,76336.0,A,maize
+117,Republic of Korea,56,5510,2020,t,91766.0,A,maize
+117,Republic of Korea,56,5510,2021,t,95141.0,A,maize
+117,Republic of Korea,27,5510,2019,t,5016083.0,A,rice
+117,Republic of Korea,27,5510,2020,t,4713162.0,A,rice
+117,Republic of Korea,27,5510,2021,t,5211037.0,A,rice
+117,Republic of Korea,15,5510,2019,t,15024.0,A,wheat
+117,Republic of Korea,15,5510,2020,t,16985.0,A,wheat
+117,Republic of Korea,15,5510,2021,t,26324.0,A,wheat
+146,Republic of Moldova,56,5510,2019,t,2129889.0,A,maize
+146,Republic of Moldova,56,5510,2020,t,785170.0,A,maize
+146,Republic of Moldova,56,5510,2021,t,2792723.0,A,maize
+146,Republic of Moldova,15,5510,2019,t,1147482.0,A,wheat
+146,Republic of Moldova,15,5510,2020,t,569735.0,A,wheat
+146,Republic of Moldova,15,5510,2021,t,1565218.0,A,wheat
+183,Romania,56,5510,2019,t,17432220.0,A,maize
+183,Romania,56,5510,2020,t,10096690.0,A,maize
+183,Romania,56,5510,2021,t,14820690.0,A,maize
+183,Romania,27,5510,2019,t,39530.0,A,rice
+183,Romania,27,5510,2020,t,24670.0,A,rice
+183,Romania,27,5510,2021,t,14980.0,A,rice
+183,Romania,15,5510,2019,t,10297110.0,A,wheat
+183,Romania,15,5510,2020,t,6392370.0,A,wheat
+183,Romania,15,5510,2021,t,10433750.0,A,wheat
+185,Russian Federation,56,5510,2019,t,14282352.0,A,maize
+185,Russian Federation,56,5510,2020,t,13879210.1,A,maize
+185,Russian Federation,56,5510,2021,t,15237582.7,A,maize
+185,Russian Federation,27,5510,2019,t,1098659.7,A,rice
+185,Russian Federation,27,5510,2020,t,1141818.9,A,rice
+185,Russian Federation,27,5510,2021,t,1076411.5,A,rice
+185,Russian Federation,15,5510,2019,t,74452692.0,A,wheat
+185,Russian Federation,15,5510,2020,t,85896325.7,A,wheat
+185,Russian Federation,15,5510,2021,t,76060948.4,A,wheat
+184,Rwanda,56,5510,2019,t,421218.19,A,maize
+184,Rwanda,56,5510,2020,t,448632.58,A,maize
+184,Rwanda,56,5510,2021,t,482682.0,A,maize
+184,Rwanda,27,5510,2019,t,131576.89,A,rice
+184,Rwanda,27,5510,2020,t,116504.47,A,rice
+184,Rwanda,27,5510,2021,t,131758.0,A,rice
+184,Rwanda,15,5510,2019,t,15686.27,A,wheat
+184,Rwanda,15,5510,2020,t,12811.42,A,wheat
+184,Rwanda,15,5510,2021,t,13684.0,A,wheat
+189,Saint Lucia,56,5510,2019,t,,M,maize
+189,Saint Lucia,56,5510,2020,t,,M,maize
+189,Saint Lucia,56,5510,2021,t,,M,maize
+191,Saint Vincent and the Grenadines,56,5510,2019,t,900.0,A,maize
+191,Saint Vincent and the Grenadines,56,5510,2020,t,848.0,A,maize
+191,Saint Vincent and the Grenadines,56,5510,2021,t,796.0,A,maize
+191,Saint Vincent and the Grenadines,27,5510,2019,t,,M,rice
+191,Saint Vincent and the Grenadines,27,5510,2020,t,,M,rice
+191,Saint Vincent and the Grenadines,27,5510,2021,t,,M,rice
+193,Sao Tome and Principe,56,5510,2019,t,761.67,E,maize
+193,Sao Tome and Principe,56,5510,2020,t,759.56,E,maize
+193,Sao Tome and Principe,56,5510,2021,t,820.74,E,maize
+194,Saudi Arabia,56,5510,2019,t,47635.0,A,maize
+194,Saudi Arabia,56,5510,2020,t,59201.0,A,maize
+194,Saudi Arabia,56,5510,2021,t,59000.0,A,maize
+194,Saudi Arabia,27,5510,2019,t,400.0,A,rice
+194,Saudi Arabia,27,5510,2020,t,787.0,A,rice
+194,Saudi Arabia,27,5510,2021,t,814.0,A,rice
+194,Saudi Arabia,15,5510,2019,t,500175.0,A,wheat
+194,Saudi Arabia,15,5510,2020,t,554562.0,A,wheat
+194,Saudi Arabia,15,5510,2021,t,612582.0,A,wheat
+195,Senegal,56,5510,2019,t,530704.97,A,maize
+195,Senegal,56,5510,2020,t,761883.04,A,maize
+195,Senegal,56,5510,2021,t,754620.83,A,maize
+195,Senegal,27,5510,2019,t,1155730.28,A,rice
+195,Senegal,27,5510,2020,t,1349723.01,A,rice
+195,Senegal,27,5510,2021,t,1382119.93,A,rice
+272,Serbia,56,5510,2019,t,7344541.62,A,maize
+272,Serbia,56,5510,2020,t,7872607.29,A,maize
+272,Serbia,56,5510,2021,t,6027130.66,A,maize
+272,Serbia,15,5510,2019,t,2534643.11,A,wheat
+272,Serbia,15,5510,2020,t,2873503.49,A,wheat
+272,Serbia,15,5510,2021,t,3442308.0,A,wheat
+197,Sierra Leone,56,5510,2019,t,38685.0,A,maize
+197,Sierra Leone,56,5510,2020,t,26549.0,A,maize
+197,Sierra Leone,56,5510,2021,t,22544.65,A,maize
+197,Sierra Leone,27,5510,2019,t,947464.0,A,rice
+197,Sierra Leone,27,5510,2020,t,1049795.0,A,rice
+197,Sierra Leone,27,5510,2021,t,1978905.17,A,rice
+199,Slovakia,56,5510,2019,t,1444810.0,A,maize
+199,Slovakia,56,5510,2020,t,1642670.0,A,maize
+199,Slovakia,56,5510,2021,t,1579120.0,A,maize
+199,Slovakia,27,5510,2019,t,0.0,A,rice
+199,Slovakia,27,5510,2020,t,0.0,A,rice
+199,Slovakia,27,5510,2021,t,0.0,A,rice
+199,Slovakia,15,5510,2019,t,1939130.0,A,wheat
+199,Slovakia,15,5510,2020,t,2133330.0,A,wheat
+199,Slovakia,15,5510,2021,t,2002240.0,A,wheat
+198,Slovenia,56,5510,2019,t,360360.0,A,maize
+198,Slovenia,56,5510,2020,t,429850.0,A,maize
+198,Slovenia,56,5510,2021,t,388830.0,A,maize
+198,Slovenia,27,5510,2019,t,0.0,A,rice
+198,Slovenia,27,5510,2020,t,0.0,A,rice
+198,Slovenia,27,5510,2021,t,0.0,A,rice
+198,Slovenia,15,5510,2019,t,139810.0,A,wheat
+198,Slovenia,15,5510,2020,t,158180.0,A,wheat
+198,Slovenia,15,5510,2021,t,154450.0,A,wheat
+25,Solomon Islands,27,5510,2019,t,2758.36,I,rice
+25,Solomon Islands,27,5510,2020,t,2761.47,I,rice
+25,Solomon Islands,27,5510,2021,t,2758.89,I,rice
+201,Somalia,56,5510,2019,t,57000.0,X,maize
+201,Somalia,56,5510,2020,t,75000.0,X,maize
+201,Somalia,56,5510,2021,t,49000.0,X,maize
+201,Somalia,27,5510,2019,t,2002.59,I,rice
+201,Somalia,27,5510,2020,t,2086.71,I,rice
+201,Somalia,27,5510,2021,t,2000.0,X,rice
+201,Somalia,15,5510,2019,t,1053.38,I,wheat
+201,Somalia,15,5510,2020,t,1057.13,I,wheat
+201,Somalia,15,5510,2021,t,1060.02,I,wheat
+202,South Africa,56,5510,2019,t,11824180.0,A,maize
+202,South Africa,56,5510,2020,t,15843545.0,A,maize
+202,South Africa,56,5510,2021,t,16315000.0,A,maize
+202,South Africa,27,5510,2019,t,3079.96,I,rice
+202,South Africa,27,5510,2020,t,3080.21,I,rice
+202,South Africa,27,5510,2021,t,3081.04,I,rice
+202,South Africa,15,5510,2019,t,1535000.0,A,wheat
+202,South Africa,15,5510,2020,t,2120000.0,A,wheat
+202,South Africa,15,5510,2021,t,2285000.0,A,wheat
+277,South Sudan,56,5510,2019,t,169427.0,A,maize
+277,South Sudan,56,5510,2020,t,181003.0,A,maize
+277,South Sudan,56,5510,2021,t,175454.0,A,maize
+277,South Sudan,27,5510,2019,t,24555.0,A,rice
+277,South Sudan,27,5510,2020,t,26232.0,A,rice
+277,South Sudan,27,5510,2021,t,26024.0,A,rice
+203,Spain,56,5510,2019,t,4184460.0,A,maize
+203,Spain,56,5510,2020,t,4214100.0,A,maize
+203,Spain,56,5510,2021,t,4597660.0,A,maize
+203,Spain,27,5510,2019,t,778780.0,A,rice
+203,Spain,27,5510,2020,t,739230.0,A,rice
+203,Spain,27,5510,2021,t,617180.0,A,rice
+203,Spain,15,5510,2019,t,6041170.0,A,wheat
+203,Spain,15,5510,2020,t,8143510.0,A,wheat
+203,Spain,15,5510,2021,t,8564630.0,A,wheat
+38,Sri Lanka,56,5510,2019,t,245647.0,A,maize
+38,Sri Lanka,56,5510,2020,t,313520.5,A,maize
+38,Sri Lanka,56,5510,2021,t,472443.9,A,maize
+38,Sri Lanka,27,5510,2019,t,4592056.0,A,rice
+38,Sri Lanka,27,5510,2020,t,5120924.0,A,rice
+38,Sri Lanka,27,5510,2021,t,5149596.0,A,rice
+276,Sudan,56,5510,2019,t,25000.0,A,maize
+276,Sudan,56,5510,2020,t,13586.96,A,maize
+276,Sudan,56,5510,2021,t,23627.84,I,maize
+276,Sudan,27,5510,2019,t,48000.0,A,rice
+276,Sudan,27,5510,2020,t,51200.0,A,rice
+276,Sudan,27,5510,2021,t,35000.0,X,rice
+276,Sudan,15,5510,2019,t,726000.0,A,wheat
+276,Sudan,15,5510,2020,t,717578.0,A,wheat
+276,Sudan,15,5510,2021,t,676380.0,X,wheat
+207,Suriname,56,5510,2019,t,142.0,A,maize
+207,Suriname,56,5510,2020,t,38.0,A,maize
+207,Suriname,56,5510,2021,t,27.0,A,maize
+207,Suriname,27,5510,2019,t,274266.0,A,rice
+207,Suriname,27,5510,2020,t,249836.0,A,rice
+207,Suriname,27,5510,2021,t,263749.0,A,rice
+210,Sweden,56,5510,2019,t,11300.0,A,maize
+210,Sweden,56,5510,2020,t,12500.0,A,maize
+210,Sweden,56,5510,2021,t,14900.0,A,maize
+210,Sweden,27,5510,2019,t,0.0,A,rice
+210,Sweden,27,5510,2020,t,0.0,A,rice
+210,Sweden,27,5510,2021,t,0.0,A,rice
+210,Sweden,15,5510,2019,t,3476800.0,A,wheat
+210,Sweden,15,5510,2020,t,3214300.0,A,wheat
+210,Sweden,15,5510,2021,t,3027800.0,A,wheat
+211,Switzerland,56,5510,2019,t,174627.0,A,maize
+211,Switzerland,56,5510,2020,t,219692.0,A,maize
+211,Switzerland,56,5510,2021,t,98216.0,A,maize
+211,Switzerland,15,5510,2019,t,497459.0,A,wheat
+211,Switzerland,15,5510,2020,t,528720.0,A,wheat
+211,Switzerland,15,5510,2021,t,459090.0,A,wheat
+212,Syrian Arab Republic,56,5510,2019,t,215309.0,A,maize
+212,Syrian Arab Republic,56,5510,2020,t,226987.35,A,maize
+212,Syrian Arab Republic,56,5510,2021,t,309841.4,A,maize
+212,Syrian Arab Republic,27,5510,2019,t,,M,rice
+212,Syrian Arab Republic,27,5510,2020,t,,M,rice
+212,Syrian Arab Republic,27,5510,2021,t,,M,rice
+212,Syrian Arab Republic,15,5510,2019,t,3085097.0,A,wheat
+212,Syrian Arab Republic,15,5510,2020,t,2848471.85,A,wheat
+212,Syrian Arab Republic,15,5510,2021,t,1951805.93,A,wheat
+208,Tajikistan,56,5510,2019,t,232898.5,A,maize
+208,Tajikistan,56,5510,2020,t,182000.0,X,maize
+208,Tajikistan,56,5510,2021,t,339800.0,A,maize
+208,Tajikistan,27,5510,2019,t,106441.7,A,rice
+208,Tajikistan,27,5510,2020,t,133400.0,A,rice
+208,Tajikistan,27,5510,2021,t,141700.0,A,rice
+208,Tajikistan,15,5510,2019,t,836884.0,A,wheat
+208,Tajikistan,15,5510,2020,t,846000.0,X,wheat
+208,Tajikistan,15,5510,2021,t,852000.0,X,wheat
+216,Thailand,56,5510,2019,t,4535058.0,A,maize
+216,Thailand,56,5510,2020,t,4990207.0,A,maize
+216,Thailand,56,5510,2021,t,4847845.0,A,maize
+216,Thailand,27,5510,2019,t,31234428.0,A,rice
+216,Thailand,27,5510,2020,t,30977600.0,A,rice
+216,Thailand,27,5510,2021,t,32117024.0,A,rice
+216,Thailand,15,5510,2019,t,1320.27,E,wheat
+216,Thailand,15,5510,2020,t,1325.73,E,wheat
+216,Thailand,15,5510,2021,t,1317.53,E,wheat
+176,Timor-Leste,56,5510,2019,t,75690.0,A,maize
+176,Timor-Leste,56,5510,2020,t,77606.0,A,maize
+176,Timor-Leste,56,5510,2021,t,56058.0,A,maize
+176,Timor-Leste,27,5510,2019,t,47822.0,A,rice
+176,Timor-Leste,27,5510,2020,t,49983.0,A,rice
+176,Timor-Leste,27,5510,2021,t,45455.0,A,rice
+217,Togo,56,5510,2019,t,912086.0,A,maize
+217,Togo,56,5510,2020,t,885030.0,A,maize
+217,Togo,56,5510,2021,t,929020.0,A,maize
+217,Togo,27,5510,2019,t,147053.0,A,rice
+217,Togo,27,5510,2020,t,159852.0,A,rice
+217,Togo,27,5510,2021,t,165541.0,A,rice
+220,Trinidad and Tobago,56,5510,2019,t,0.0,A,maize
+220,Trinidad and Tobago,56,5510,2020,t,0.0,A,maize
+220,Trinidad and Tobago,56,5510,2021,t,0.0,A,maize
+220,Trinidad and Tobago,27,5510,2019,t,575.0,A,rice
+220,Trinidad and Tobago,27,5510,2020,t,734.0,A,rice
+220,Trinidad and Tobago,27,5510,2021,t,351.1,A,rice
+222,Tunisia,15,5510,2019,t,1455000.0,A,wheat
+222,Tunisia,15,5510,2020,t,1042000.0,A,wheat
+222,Tunisia,15,5510,2021,t,1193000.0,A,wheat
+223,Türkiye,56,5510,2019,t,6000000.0,A,maize
+223,Türkiye,56,5510,2020,t,6500000.0,A,maize
+223,Türkiye,56,5510,2021,t,6750000.0,A,maize
+223,Türkiye,27,5510,2019,t,1000000.0,A,rice
+223,Türkiye,27,5510,2020,t,980000.0,A,rice
+223,Türkiye,27,5510,2021,t,1000000.0,A,rice
+223,Türkiye,15,5510,2019,t,19000000.0,A,wheat
+223,Türkiye,15,5510,2020,t,20500000.0,A,wheat
+223,Türkiye,15,5510,2021,t,17650000.0,A,wheat
+213,Turkmenistan,56,5510,2019,t,13426.0,A,maize
+213,Turkmenistan,56,5510,2020,t,14306.46,A,maize
+213,Turkmenistan,56,5510,2021,t,11632.33,A,maize
+213,Turkmenistan,27,5510,2019,t,85069.7,A,rice
+213,Turkmenistan,27,5510,2020,t,86234.1,A,rice
+213,Turkmenistan,27,5510,2021,t,86213.62,A,rice
+213,Turkmenistan,15,5510,2019,t,1654024.0,A,wheat
+213,Turkmenistan,15,5510,2020,t,1480733.0,A,wheat
+213,Turkmenistan,15,5510,2021,t,1300000.0,E,wheat
+226,Uganda,56,5510,2019,t,2760000.0,A,maize
+226,Uganda,56,5510,2020,t,3500000.0,A,maize
+226,Uganda,56,5510,2021,t,3500000.0,A,maize
+226,Uganda,27,5510,2019,t,167000.0,A,rice
+226,Uganda,27,5510,2020,t,275000.0,A,rice
+226,Uganda,27,5510,2021,t,327900.0,A,rice
+226,Uganda,15,5510,2019,t,24000.0,X,wheat
+226,Uganda,15,5510,2020,t,25000.0,X,wheat
+226,Uganda,15,5510,2021,t,25000.0,X,wheat
+230,Ukraine,56,5510,2019,t,35880050.0,A,maize
+230,Ukraine,56,5510,2020,t,30290340.0,A,maize
+230,Ukraine,56,5510,2021,t,42109850.0,A,maize
+230,Ukraine,27,5510,2019,t,54570.0,A,rice
+230,Ukraine,27,5510,2020,t,60680.0,A,rice
+230,Ukraine,27,5510,2021,t,49480.0,A,rice
+230,Ukraine,15,5510,2019,t,28370280.0,A,wheat
+230,Ukraine,15,5510,2020,t,24912350.0,A,wheat
+230,Ukraine,15,5510,2021,t,32183300.0,A,wheat
+225,United Arab Emirates,56,5510,2019,t,26072.05,A,maize
+225,United Arab Emirates,56,5510,2020,t,26405.0,A,maize
+225,United Arab Emirates,56,5510,2021,t,23474.84,A,maize
+225,United Arab Emirates,15,5510,2019,t,,M,wheat
+225,United Arab Emirates,15,5510,2020,t,,M,wheat
+225,United Arab Emirates,15,5510,2021,t,,M,wheat
+229,United Kingdom of Great Britain and Northern Ireland,15,5510,2019,t,16225000.0,A,wheat
+229,United Kingdom of Great Britain and Northern Ireland,15,5510,2020,t,9658000.0,A,wheat
+229,United Kingdom of Great Britain and Northern Ireland,15,5510,2021,t,13988000.0,A,wheat
+215,United Republic of Tanzania,56,5510,2019,t,5652005.0,A,maize
+215,United Republic of Tanzania,56,5510,2020,t,6711000.0,A,maize
+215,United Republic of Tanzania,56,5510,2021,t,7039000.0,A,maize
+215,United Republic of Tanzania,27,5510,2019,t,3474766.0,A,rice
+215,United Republic of Tanzania,27,5510,2020,t,4527500.0,A,rice
+215,United Republic of Tanzania,27,5510,2021,t,4045400.0,A,rice
+215,United Republic of Tanzania,15,5510,2019,t,63388.0,A,wheat
+215,United Republic of Tanzania,15,5510,2020,t,77276.0,A,wheat
+215,United Republic of Tanzania,15,5510,2021,t,70000.0,A,wheat
+231,United States of America,56,5510,2019,t,345962110.0,A,maize
+231,United States of America,56,5510,2020,t,358447310.0,A,maize
+231,United States of America,56,5510,2021,t,381469380.0,A,maize
+231,United States of America,27,5510,2019,t,8396180.0,A,rice
+231,United States of America,27,5510,2020,t,10319860.0,A,rice
+231,United States of America,27,5510,2021,t,8665970.0,A,rice
+231,United States of America,15,5510,2019,t,52580890.0,A,wheat
+231,United States of America,15,5510,2020,t,49751180.0,A,wheat
+231,United States of America,15,5510,2021,t,44803690.0,A,wheat
+234,Uruguay,56,5510,2019,t,816000.0,A,maize
+234,Uruguay,56,5510,2020,t,763100.0,A,maize
+234,Uruguay,56,5510,2021,t,769500.0,A,maize
+234,Uruguay,27,5510,2019,t,1200000.0,A,rice
+234,Uruguay,27,5510,2020,t,1209000.0,A,rice
+234,Uruguay,27,5510,2021,t,1309000.0,A,rice
+234,Uruguay,15,5510,2019,t,727600.0,A,wheat
+234,Uruguay,15,5510,2020,t,776300.0,A,wheat
+234,Uruguay,15,5510,2021,t,936400.0,A,wheat
+235,Uzbekistan,56,5510,2019,t,421273.0,A,maize
+235,Uzbekistan,56,5510,2020,t,475341.0,A,maize
+235,Uzbekistan,56,5510,2021,t,590016.0,A,maize
+235,Uzbekistan,27,5510,2019,t,314659.0,A,rice
+235,Uzbekistan,27,5510,2020,t,293451.0,A,rice
+235,Uzbekistan,27,5510,2021,t,334226.0,A,rice
+235,Uzbekistan,15,5510,2019,t,6093462.0,A,wheat
+235,Uzbekistan,15,5510,2020,t,6157844.0,A,wheat
+235,Uzbekistan,15,5510,2021,t,5984756.0,A,wheat
+155,Vanuatu,56,5510,2019,t,932.3,I,maize
+155,Vanuatu,56,5510,2020,t,945.56,I,maize
+155,Vanuatu,56,5510,2021,t,956.94,I,maize
+236,Venezuela (Bolivarian Republic of),56,5510,2019,t,1023089.0,A,maize
+236,Venezuela (Bolivarian Republic of),56,5510,2020,t,1636271.0,A,maize
+236,Venezuela (Bolivarian Republic of),56,5510,2021,t,2633976.0,A,maize
+236,Venezuela (Bolivarian Republic of),27,5510,2019,t,516752.0,A,rice
+236,Venezuela (Bolivarian Republic of),27,5510,2020,t,704531.0,A,rice
+236,Venezuela (Bolivarian Republic of),27,5510,2021,t,593932.0,A,rice
+236,Venezuela (Bolivarian Republic of),15,5510,2019,t,831.0,A,wheat
+236,Venezuela (Bolivarian Republic of),15,5510,2020,t,662.81,A,wheat
+236,Venezuela (Bolivarian Republic of),15,5510,2021,t,736.0,A,wheat
+237,Viet Nam,56,5510,2019,t,4732148.6,A,maize
+237,Viet Nam,56,5510,2020,t,4558107.16,A,maize
+237,Viet Nam,56,5510,2021,t,4446383.17,A,maize
+237,Viet Nam,27,5510,2019,t,43495487.58,A,rice
+237,Viet Nam,27,5510,2020,t,42764999.76,A,rice
+237,Viet Nam,27,5510,2021,t,43852728.69,A,rice
+249,Yemen,56,5510,2019,t,48290.0,A,maize
+249,Yemen,56,5510,2020,t,86159.0,X,maize
+249,Yemen,56,5510,2021,t,94375.0,X,maize
+249,Yemen,15,5510,2019,t,100332.0,A,wheat
+249,Yemen,15,5510,2020,t,130000.0,X,wheat
+249,Yemen,15,5510,2021,t,115943.92,I,wheat
+251,Zambia,56,5510,2019,t,2004389.36,A,maize
+251,Zambia,56,5510,2020,t,3387469.57,A,maize
+251,Zambia,56,5510,2021,t,3620243.9,A,maize
+251,Zambia,27,5510,2019,t,29584.32,A,rice
+251,Zambia,27,5510,2020,t,34629.66,A,rice
+251,Zambia,27,5510,2021,t,65875.83,A,rice
+251,Zambia,15,5510,2019,t,151850.47,A,wheat
+251,Zambia,15,5510,2020,t,191619.8,A,wheat
+251,Zambia,15,5510,2021,t,205881.95,A,wheat
+181,Zimbabwe,56,5510,2019,t,773976.0,A,maize
+181,Zimbabwe,56,5510,2020,t,1202347.0,A,maize
+181,Zimbabwe,56,5510,2021,t,1469664.0,A,maize
+181,Zimbabwe,27,5510,2019,t,1134.0,A,rice
+181,Zimbabwe,27,5510,2020,t,192.0,A,rice
+181,Zimbabwe,27,5510,2021,t,2908.0,A,rice
+181,Zimbabwe,15,5510,2019,t,94685.0,A,wheat
+181,Zimbabwe,15,5510,2020,t,212530.0,A,wheat
+181,Zimbabwe,15,5510,2021,t,337212.0,A,wheat
+5000,World,56,5510,2019,t,1138850842.98,A,maize
+5000,World,56,5510,2020,t,1153946743.92,A,maize
+5000,World,56,5510,2021,t,1203326824.78,A,maize
+5000,World,27,5510,2019,t,755088170.79,A,rice
+5000,World,27,5510,2020,t,771604782.77,A,rice
+5000,World,27,5510,2021,t,791062868.84,A,rice
+5000,World,15,5510,2019,t,760643589.04,A,wheat
+5000,World,15,5510,2020,t,775796488.7,A,wheat
+5000,World,15,5510,2021,t,783124200.41,A,wheat
+5100,Africa,56,5510,2019,t,85822499.08,A,maize
+5100,Africa,56,5510,2020,t,94084797.32,A,maize
+5100,Africa,56,5510,2021,t,98129831.41,A,maize
+5100,Africa,27,5510,2019,t,36277876.51,A,rice
+5100,Africa,27,5510,2020,t,37603395.83,A,rice
+5100,Africa,27,5510,2021,t,38627414.71,A,rice
+5100,Africa,15,5510,2019,t,26736126.39,A,wheat
+5100,Africa,15,5510,2020,t,25697254.86,A,wheat
+5100,Africa,15,5510,2021,t,31231382.63,A,wheat
+5101,Eastern Africa,56,5510,2019,t,32347123.32,E,maize
+5101,Eastern Africa,56,5510,2020,t,36234085.01,A,maize
+5101,Eastern Africa,56,5510,2021,t,38665574.77,A,maize
+5101,Eastern Africa,27,5510,2019,t,8636883.5,A,rice
+5101,Eastern Africa,27,5510,2020,t,10129957.34,A,rice
+5101,Eastern Africa,27,5510,2021,t,10119636.58,A,rice
+5101,Eastern Africa,15,5510,2019,t,6285393.11,E,wheat
+5101,Eastern Africa,15,5510,2020,t,6781219.35,E,wheat
+5101,Eastern Africa,15,5510,2021,t,7285515.25,A,wheat
+5102,Middle Africa,56,5510,2019,t,7753660.41,A,maize
+5102,Middle Africa,56,5510,2020,t,7915763.81,A,maize
+5102,Middle Africa,56,5510,2021,t,7946043.03,A,maize
+5102,Middle Africa,27,5510,2019,t,1987762.21,A,rice
+5102,Middle Africa,27,5510,2020,t,2107024.2,A,rice
+5102,Middle Africa,27,5510,2021,t,2202104.1,A,rice
+5102,Middle Africa,15,5510,2019,t,17699.5,E,wheat
+5102,Middle Africa,15,5510,2020,t,15856.67,E,wheat
+5102,Middle Africa,15,5510,2021,t,20529.76,E,wheat
+5103,Northern Africa,56,5510,2019,t,7668608.8,A,maize
+5103,Northern Africa,56,5510,2020,t,7643281.76,A,maize
+5103,Northern Africa,56,5510,2021,t,8129923.14,A,maize
+5103,Northern Africa,27,5510,2019,t,4917202.17,A,rice
+5103,Northern Africa,27,5510,2020,t,4921210.93,A,rice
+5103,Northern Africa,27,5510,2021,t,4328110.05,A,rice
+5103,Northern Africa,15,5510,2019,t,18781985.52,A,wheat
+5103,Northern Africa,15,5510,2020,t,16660014.5,A,wheat
+5103,Northern Africa,15,5510,2021,t,21554024.85,A,wheat
+5104,Southern Africa,56,5510,2019,t,11996078.64,A,maize
+5104,Southern Africa,56,5510,2020,t,16074415.57,A,maize
+5104,Southern Africa,56,5510,2021,t,16649116.11,A,maize
+5104,Southern Africa,27,5510,2019,t,3879.96,E,rice
+5104,Southern Africa,27,5510,2020,t,4080.21,E,rice
+5104,Southern Africa,27,5510,2021,t,4081.04,E,rice
+5104,Southern Africa,15,5510,2019,t,1543623.65,A,wheat
+5104,Southern Africa,15,5510,2020,t,2135250.09,A,wheat
+5104,Southern Africa,15,5510,2021,t,2300897.34,A,wheat
+5105,Western Africa,56,5510,2019,t,26057027.9,A,maize
+5105,Western Africa,56,5510,2020,t,26217251.16,A,maize
+5105,Western Africa,56,5510,2021,t,26739174.36,A,maize
+5105,Western Africa,27,5510,2019,t,20732148.68,A,rice
+5105,Western Africa,27,5510,2020,t,20441123.15,A,rice
+5105,Western Africa,27,5510,2021,t,21973482.94,A,rice
+5105,Western Africa,15,5510,2019,t,107424.61,A,wheat
+5105,Western Africa,15,5510,2020,t,104914.25,E,wheat
+5105,Western Africa,15,5510,2021,t,70415.44,A,wheat
+5200,Americas,56,5510,2019,t,562792263.79,A,maize
+5200,Americas,56,5510,2020,t,580219279.83,A,maize
+5200,Americas,56,5510,2021,t,591449495.6,A,maize
+5200,Americas,27,5510,2019,t,34415716.52,A,rice
+5200,Americas,27,5510,2020,t,38036501.77,A,rice
+5200,Americas,27,5510,2021,t,37217971.88,A,rice
+5200,Americas,15,5510,2019,t,117786632.39,A,wheat
+5200,Americas,15,5510,2020,t,115994841.47,A,wheat
+5200,Americas,15,5510,2021,t,104316347.93,A,wheat
+5203,Northern America,56,5510,2019,t,359366010.0,A,maize
+5203,Northern America,56,5510,2020,t,372010610.0,A,maize
+5203,Northern America,56,5510,2021,t,396080172.0,A,maize
+5203,Northern America,27,5510,2019,t,8396180.0,A,rice
+5203,Northern America,27,5510,2020,t,10319860.0,A,rice
+5203,Northern America,27,5510,2021,t,8665970.0,A,rice
+5203,Northern America,15,5510,2019,t,85250690.0,A,wheat
+5203,Northern America,15,5510,2020,t,85188380.0,A,wheat
+5203,Northern America,15,5510,2021,t,67225790.0,A,wheat
+5204,Central America,56,5510,2019,t,31051991.55,A,maize
+5204,Central America,56,5510,2020,t,31446129.05,A,maize
+5204,Central America,56,5510,2021,t,31700845.53,A,maize
+5204,Central America,27,5510,2019,t,1363598.67,A,rice
+5204,Central America,27,5510,2020,t,1428090.53,A,rice
+5204,Central America,27,5510,2021,t,1418555.71,A,rice
+5204,Central America,15,5510,2019,t,3245482.22,A,wheat
+5204,Central America,15,5510,2020,t,2988197.66,A,wheat
+5204,Central America,15,5510,2021,t,3285303.2,A,wheat
+5206,Caribbean,56,5510,2019,t,555749.76,A,maize
+5206,Caribbean,56,5510,2020,t,443809.59,A,maize
+5206,Caribbean,56,5510,2021,t,497867.18,E,maize
+5206,Caribbean,27,5510,2019,t,1499804.18,A,rice
+5206,Caribbean,27,5510,2020,t,1363672.24,A,rice
+5206,Caribbean,27,5510,2021,t,1390262.96,A,rice
+5207,South America,56,5510,2019,t,171818512.48,A,maize
+5207,South America,56,5510,2020,t,176318731.19,A,maize
+5207,South America,56,5510,2021,t,163170610.89,A,maize
+5207,South America,27,5510,2019,t,23156133.67,A,rice
+5207,South America,27,5510,2020,t,24924879.0,A,rice
+5207,South America,27,5510,2021,t,25743183.21,A,rice
+5207,South America,15,5510,2019,t,29290460.18,A,wheat
+5207,South America,15,5510,2020,t,27818263.81,A,wheat
+5207,South America,15,5510,2021,t,33805254.73,A,wheat
+5300,Asia,56,5510,2019,t,356907002.29,A,maize
+5300,Asia,56,5510,2020,t,355753470.83,A,maize
+5300,Asia,56,5510,2021,t,371336987.64,A,maize
+5300,Asia,27,5510,2019,t,680284963.63,A,rice
+5300,Asia,27,5510,2020,t,691835394.48,A,rice
+5300,Asia,27,5510,2021,t,710992773.85,A,rice
+5300,Asia,15,5510,2019,t,335113335.7,A,wheat
+5300,Asia,15,5510,2020,t,346931555.89,A,wheat
+5300,Asia,15,5510,2021,t,341571448.82,A,wheat
+5301,Central Asia,56,5510,2019,t,2275362.05,A,maize
+5301,Central Asia,56,5510,2020,t,2343840.31,A,maize
+5301,Central Asia,56,5510,2021,t,2762095.81,A,maize
+5301,Central Asia,27,5510,2019,t,1108057.22,A,rice
+5301,Central Asia,27,5510,2020,t,1114333.47,A,rice
+5301,Central Asia,27,5510,2021,t,1112248.92,A,rice
+5301,Central Asia,15,5510,2019,t,20637234.91,A,wheat
+5301,Central Asia,15,5510,2020,t,23371578.64,A,wheat
+5301,Central Asia,15,5510,2021,t,20313590.97,A,wheat
+5302,Eastern Asia,56,5510,2019,t,263600737.98,A,maize
+5302,Eastern Asia,56,5510,2020,t,263182535.03,A,maize
+5302,Eastern Asia,56,5510,2021,t,275157432.67,A,maize
+5302,Eastern Asia,27,5510,2019,t,229765107.3,A,rice
+5302,Eastern Asia,27,5510,2020,t,230913009.6,A,rice
+5302,Eastern Asia,27,5510,2021,t,232331107.0,A,rice
+5302,Eastern Asia,15,5510,2019,t,135152069.78,A,wheat
+5302,Eastern Asia,15,5510,2020,t,135717414.13,A,wheat
+5302,Eastern Asia,15,5510,2021,t,138726847.03,A,wheat
+5303,Southern Asia,56,5510,2019,t,42962845.46,A,maize
+5303,Southern Asia,56,5510,2020,t,47872533.9,A,maize
+5303,Southern Asia,56,5510,2021,t,50616832.63,A,maize
+5303,Southern Asia,27,5510,2019,t,256162256.24,A,rice
+5303,Southern Asia,27,5510,2020,t,267402075.7,A,rice
+5303,Southern Asia,27,5510,2021,t,279973859.52,A,rice
+5303,Southern Asia,15,5510,2019,t,149574307.54,A,wheat
+5303,Southern Asia,15,5510,2020,t,155049433.24,A,wheat
+5303,Southern Asia,15,5510,2021,t,155414050.94,A,wheat
+5304,South-eastern Asia,56,5510,2019,t,40646131.15,A,maize
+5304,South-eastern Asia,56,5510,2020,t,34329514.05,A,maize
+5304,South-eastern Asia,56,5510,2021,t,34561330.1,A,maize
+5304,South-eastern Asia,27,5510,2019,t,191663367.87,A,rice
+5304,South-eastern Asia,27,5510,2020,t,190951632.41,A,rice
+5304,South-eastern Asia,27,5510,2021,t,196142219.11,A,rice
+5304,South-eastern Asia,15,5510,2019,t,111983.27,A,wheat
+5304,South-eastern Asia,15,5510,2020,t,106782.73,A,wheat
+5304,South-eastern Asia,15,5510,2021,t,100924.53,A,wheat
+5305,Western Asia,56,5510,2019,t,7421925.65,A,maize
+5305,Western Asia,56,5510,2020,t,8025047.54,A,maize
+5305,Western Asia,56,5510,2021,t,8239296.44,A,maize
+5305,Western Asia,27,5510,2019,t,1586175.0,A,rice
+5305,Western Asia,27,5510,2020,t,1454343.3,A,rice
+5305,Western Asia,27,5510,2021,t,1433339.3,A,rice
+5305,Western Asia,15,5510,2019,t,29637740.2,A,wheat
+5305,Western Asia,15,5510,2020,t,32686347.15,A,wheat
+5305,Western Asia,15,5510,2021,t,27016035.35,A,wheat
+5400,Europe,56,5510,2019,t,132781468.62,A,maize
+5400,Europe,56,5510,2020,t,123405865.39,A,maize
+5400,Europe,56,5510,2021,t,141872784.16,A,maize
+5400,Europe,27,5510,2019,t,4032387.7,A,rice
+5400,Europe,27,5510,2020,t,4066616.9,A,rice
+5400,Europe,27,5510,2021,t,3787543.5,A,rice
+5400,Europe,15,5510,2019,t,266129076.11,A,wheat
+5400,Europe,15,5510,2020,t,254796479.19,A,wheat
+5400,Europe,15,5510,2021,t,269344628.3,A,wheat
+5401,Eastern Europe,56,5510,2019,t,88838942.0,A,maize
+5401,Eastern Europe,56,5510,2020,t,76669303.1,A,maize
+5401,Eastern Europe,56,5510,2021,t,95849855.7,A,maize
+5401,Eastern Europe,27,5510,2019,t,1274709.7,A,rice
+5401,Eastern Europe,27,5510,2020,t,1304718.9,A,rice
+5401,Eastern Europe,27,5510,2021,t,1208511.5,A,rice
+5401,Eastern Europe,15,5510,2019,t,145832344.0,A,wheat
+5401,Eastern Europe,15,5510,2020,t,150139391.7,A,wheat
+5401,Eastern Europe,15,5510,2021,t,154174066.4,A,wheat
+5402,Northern Europe,56,5510,2019,t,150090.0,A,maize
+5402,Northern Europe,56,5510,2020,t,192930.0,A,maize
+5402,Northern Europe,56,5510,2021,t,164850.0,A,maize
+5402,Northern Europe,27,5510,2019,t,0.0,A,rice
+5402,Northern Europe,27,5510,2020,t,0.0,A,rice
+5402,Northern Europe,27,5510,2021,t,0.0,A,rice
+5402,Northern Europe,15,5510,2019,t,33364960.0,A,wheat
+5402,Northern Europe,15,5510,2020,t,26635620.0,A,wheat
+5402,Northern Europe,15,5510,2021,t,30035850.0,A,wheat
+5403,Southern Europe,56,5510,2019,t,24230929.62,A,maize
+5403,Southern Europe,56,5510,2020,t,25578140.29,A,maize
+5403,Southern Europe,56,5510,2021,t,22882502.46,A,maize
+5403,Southern Europe,27,5510,2019,t,2675108.0,A,rice
+5403,Southern Europe,27,5510,2020,t,2686438.0,A,rice
+5403,Southern Europe,27,5510,2021,t,2516692.0,A,rice
+5403,Southern Europe,15,5510,2019,t,18054703.11,A,wheat
+5403,Southern Europe,15,5510,2020,t,20741057.49,A,wheat
+5403,Southern Europe,15,5510,2021,t,22456801.9,A,wheat
+5404,Western Europe,56,5510,2019,t,19561507.0,A,maize
+5404,Western Europe,56,5510,2020,t,20965492.0,A,maize
+5404,Western Europe,56,5510,2021,t,22975576.0,A,maize
+5404,Western Europe,27,5510,2019,t,82570.0,A,rice
+5404,Western Europe,27,5510,2020,t,75460.0,A,rice
+5404,Western Europe,27,5510,2021,t,62340.0,A,rice
+5404,Western Europe,15,5510,2019,t,68877069.0,A,wheat
+5404,Western Europe,15,5510,2020,t,57280410.0,A,wheat
+5404,Western Europe,15,5510,2021,t,62677910.0,A,wheat
+5500,Oceania,56,5510,2019,t,547609.21,A,maize
+5500,Oceania,56,5510,2020,t,483330.55,A,maize
+5500,Oceania,56,5510,2021,t,537725.97,A,maize
+5500,Oceania,27,5510,2019,t,77226.43,A,rice
+5500,Oceania,27,5510,2020,t,62873.79,A,rice
+5500,Oceania,27,5510,2021,t,437164.9,A,rice
+5500,Oceania,15,5510,2019,t,14878418.44,A,wheat
+5500,Oceania,15,5510,2020,t,32376357.3,A,wheat
+5500,Oceania,15,5510,2021,t,36660392.73,A,wheat
+5501,Australia and New Zealand,56,5510,2019,t,523161.16,A,maize
+5501,Australia and New Zealand,56,5510,2020,t,457649.56,A,maize
+5501,Australia and New Zealand,56,5510,2021,t,514936.87,A,maize
+5501,Australia and New Zealand,27,5510,2019,t,66835.34,A,rice
+5501,Australia and New Zealand,27,5510,2020,t,50226.33,A,rice
+5501,Australia and New Zealand,27,5510,2021,t,422977.54,A,rice
+5501,Australia and New Zealand,15,5510,2019,t,14878309.44,A,wheat
+5501,Australia and New Zealand,15,5510,2020,t,32376303.7,A,wheat
+5501,Australia and New Zealand,15,5510,2021,t,36660308.23,A,wheat
+5502,Melanesia,56,5510,2019,t,24356.32,E,maize
+5502,Melanesia,56,5510,2020,t,25590.97,E,maize
+5502,Melanesia,56,5510,2021,t,22698.54,E,maize
+5502,Melanesia,27,5510,2019,t,10207.27,E,rice
+5502,Melanesia,27,5510,2020,t,12466.76,A,rice
+5502,Melanesia,27,5510,2021,t,14005.56,A,rice
+5502,Melanesia,15,5510,2019,t,109.0,A,wheat
+5502,Melanesia,15,5510,2020,t,53.6,A,wheat
+5502,Melanesia,15,5510,2021,t,84.5,A,wheat
+5503,Micronesia,56,5510,2019,t,91.73,E,maize
+5503,Micronesia,56,5510,2020,t,90.02,E,maize
+5503,Micronesia,56,5510,2021,t,90.56,E,maize
+5503,Micronesia,27,5510,2019,t,183.82,E,rice
+5503,Micronesia,27,5510,2020,t,180.7,E,rice
+5503,Micronesia,27,5510,2021,t,181.8,E,rice
+5707,European Union (27),56,5510,2019,t,70099300.0,A,maize
+5707,European Union (27),56,5510,2020,t,67305300.0,A,maize
+5707,European Union (27),56,5510,2021,t,73015220.0,A,maize
+5707,European Union (27),27,5510,2019,t,2857880.0,A,rice
+5707,European Union (27),27,5510,2020,t,2844600.0,A,rice
+5707,European Union (27),27,5510,2021,t,2642690.0,A,rice
+5707,European Union (27),15,5510,2019,t,139432180.0,A,wheat
+5707,European Union (27),15,5510,2020,t,126418100.0,A,wheat
+5707,European Union (27),15,5510,2021,t,138180510.0,A,wheat
+5801,Least Developed Countries (LDCs),56,5510,2019,t,53361029.89,A,maize
+5801,Least Developed Countries (LDCs),56,5510,2020,t,57686428.14,A,maize
+5801,Least Developed Countries (LDCs),56,5510,2021,t,60678827.39,A,maize
+5801,Least Developed Countries (LDCs),27,5510,2019,t,121957121.46,A,rice
+5801,Least Developed Countries (LDCs),27,5510,2020,t,125029603.0,A,rice
+5801,Least Developed Countries (LDCs),27,5510,2021,t,128713718.35,A,rice
+5801,Least Developed Countries (LDCs),15,5510,2019,t,14713135.23,E,wheat
+5801,Least Developed Countries (LDCs),15,5510,2020,t,15583421.6,E,wheat
+5801,Least Developed Countries (LDCs),15,5510,2021,t,14777207.15,A,wheat
+5802,Land Locked Developing Countries (LLDCs),56,5510,2019,t,42641301.03,A,maize
+5802,Land Locked Developing Countries (LLDCs),56,5510,2020,t,44207650.29,A,maize
+5802,Land Locked Developing Countries (LLDCs),56,5510,2021,t,47609033.28,A,maize
+5802,Land Locked Developing Countries (LLDCs),27,5510,2019,t,17423452.79,A,rice
+5802,Land Locked Developing Countries (LLDCs),27,5510,2020,t,17589270.66,A,rice
+5802,Land Locked Developing Countries (LLDCs),27,5510,2021,t,16732946.91,A,rice
+5802,Land Locked Developing Countries (LLDCs),15,5510,2019,t,38978952.29,A,wheat
+5802,Land Locked Developing Countries (LLDCs),15,5510,2020,t,41835579.12,A,wheat
+5802,Land Locked Developing Countries (LLDCs),15,5510,2021,t,38890846.58,A,wheat
+5803,Small Island Developing States (SIDS),56,5510,2019,t,747383.01,A,maize
+5803,Small Island Developing States (SIDS),56,5510,2020,t,668197.72,A,maize
+5803,Small Island Developing States (SIDS),56,5510,2021,t,727671.92,A,maize
+5803,Small Island Developing States (SIDS),27,5510,2019,t,3083109.27,A,rice
+5803,Small Island Developing States (SIDS),27,5510,2020,t,2945827.7,A,rice
+5803,Small Island Developing States (SIDS),27,5510,2021,t,2802566.32,A,rice
+5803,Small Island Developing States (SIDS),15,5510,2019,t,109.0,A,wheat
+5803,Small Island Developing States (SIDS),15,5510,2020,t,53.6,A,wheat
+5803,Small Island Developing States (SIDS),15,5510,2021,t,84.5,A,wheat
+5815,Low Income Food Deficit Countries (LIFDCs),56,5510,2019,t,52353713.86,A,maize
+5815,Low Income Food Deficit Countries (LIFDCs),56,5510,2020,t,54853733.55,A,maize
+5815,Low Income Food Deficit Countries (LIFDCs),56,5510,2021,t,57901021.82,A,maize
+5815,Low Income Food Deficit Countries (LIFDCs),27,5510,2019,t,30161111.61,A,rice
+5815,Low Income Food Deficit Countries (LIFDCs),27,5510,2020,t,31554088.65,A,rice
+5815,Low Income Food Deficit Countries (LIFDCs),27,5510,2021,t,32130292.87,A,rice
+5815,Low Income Food Deficit Countries (LIFDCs),15,5510,2019,t,24593810.67,A,wheat
+5815,Low Income Food Deficit Countries (LIFDCs),15,5510,2020,t,25441233.82,A,wheat
+5815,Low Income Food Deficit Countries (LIFDCs),15,5510,2021,t,23303441.35,A,wheat
+5817,Net Food Importing Developing Countries (NFIDCs),56,5510,2019,t,78382321.6,A,maize
+5817,Net Food Importing Developing Countries (NFIDCs),56,5510,2020,t,84668874.6,A,maize
+5817,Net Food Importing Developing Countries (NFIDCs),56,5510,2021,t,89551523.05,A,maize
+5817,Net Food Importing Developing Countries (NFIDCs),27,5510,2019,t,149739320.39,A,rice
+5817,Net Food Importing Developing Countries (NFIDCs),27,5510,2020,t,154798634.77,A,rice
+5817,Net Food Importing Developing Countries (NFIDCs),27,5510,2021,t,159466255.83,A,rice
+5817,Net Food Importing Developing Countries (NFIDCs),15,5510,2019,t,54104269.66,A,wheat
+5817,Net Food Importing Developing Countries (NFIDCs),15,5510,2020,t,54576829.49,A,wheat
+5817,Net Food Importing Developing Countries (NFIDCs),15,5510,2021,t,61981500.37,A,wheat

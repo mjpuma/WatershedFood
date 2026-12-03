@@ -1,0 +1,17 @@
+{
+  "rows": 282,
+  "spatial_defined": 235,
+  "positive_defined": 208,
+  "spatial_gt_one": 0,
+  "screen_rows": 114,
+  "screen_ge50": 70,
+  "screen_ge90": 40,
+  "distinct_screen_jurisdictions": 48,
+  "national_agreement_pairs": 176,
+  "cross_2020_gt1": 18,
+  "cross_mean_gt1": 22,
+  "national_median_ratio": 0.9943441039491445,
+  "national_ratio_outside_20pct": 30,
+  "screen_irrigated_ge50_and_share_ge50": 27,
+  "population_total_selected": 1886616997.599155
+}

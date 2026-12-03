@@ -1,0 +1,224 @@
+[
+  {
+    "id": 1,
+    "title": "The 12-basin pilot",
+    "caption": "Actual basin intersections dissolved to the original pilot footprint; contextual world outlines are simplified and are not used in calculations.",
+    "file": "01.png"
+  },
+  {
+    "id": 2,
+    "title": "Population within selected watersheds",
+    "caption": "GHS-POP 2020 modeled population, millions; not observed census counts. Log color scale.",
+    "file": "02.png"
+  },
+  {
+    "id": 3,
+    "title": "Harvested area per resident",
+    "caption": "All 46 categories, including nonfood crops; harvested area counts repeated harvests and is not agricultural land area or self-sufficiency. m\u00b2/person; log scale.",
+    "file": "03.png"
+  },
+  {
+    "id": 4,
+    "title": "Crop diversity across watersheds",
+    "caption": "Effective number of harvested-area crop categories, Hill order two; 46-category inventory.",
+    "file": "04.png"
+  },
+  {
+    "id": 5,
+    "title": "Between-jurisdiction crop differentiation",
+    "caption": "Beta = gamma/alpha. National partition dependence is intrinsic; values near one in single-jurisdiction basins are not evidence of spatial homogeneity.",
+    "file": "05.png"
+  },
+  {
+    "id": 6,
+    "title": "Irrigated share of reported crop mass",
+    "caption": "Production-mass weighted across 46 crop categories; not water withdrawal, water scarcity or irrigation area. Percent.",
+    "file": "06.png"
+  },
+  {
+    "id": 7,
+    "title": "Concentrated staple production across the pilot",
+    "caption": "Number of grain\u2013jurisdiction rows with \u2265100 kt modeled basin output and \u226550% of national modeled production. Descriptive threshold, not vulnerability classification.",
+    "file": "07.png"
+  },
+  {
+    "id": 8,
+    "title": "Wheat: maximum single-basin national share",
+    "caption": "Percent of national modeled crop output in the most important sampled basin; gray = not mapped or no positive comparison. Simplified display geography; some ISO matches absent. No summing across basins.",
+    "file": "08.png"
+  },
+  {
+    "id": 9,
+    "title": "Maize: maximum single-basin national share",
+    "caption": "Percent of national modeled crop output in the most important sampled basin; gray = not mapped or no positive comparison. Simplified display geography; some ISO matches absent. No summing across basins.",
+    "file": "09.png"
+  },
+  {
+    "id": 10,
+    "title": "Rice: maximum single-basin national share",
+    "caption": "Percent of national modeled crop output in the most important sampled basin; gray = not mapped or no positive comparison. Simplified display geography; some ISO matches absent. No summing across basins.",
+    "file": "10.png"
+  },
+  {
+    "id": 11,
+    "title": "Population scale",
+    "caption": "GHS-POP counts; 2020 structural snapshot.",
+    "file": "11.png"
+  },
+  {
+    "id": 12,
+    "title": "Productive-capacity contrast",
+    "caption": "Log scale; not dietary capacity. Murray\u2013Darling and Colorado illustrate a wide structural contrast.",
+    "file": "12.png"
+  },
+  {
+    "id": 13,
+    "title": "Effective crop diversity",
+    "caption": "Area-based pooled diversity; all 46 categories.",
+    "file": "13.png"
+  },
+  {
+    "id": 14,
+    "title": "Differentiation among national jurisdictions",
+    "caption": "Partition-dependent differentiation; compare alongside jurisdiction counts.",
+    "file": "14.png"
+  },
+  {
+    "id": 15,
+    "title": "Crop composition across basins",
+    "caption": "Eight largest crop categories by total reported area across pilot (not global) and all other categories combined.",
+    "file": "15.png"
+  },
+  {
+    "id": 16,
+    "title": "National dependence: all positive mapped rows",
+    "caption": "Rows are basin \u00d7 jurisdiction \u00d7 crop; box and points are descriptive, not independent statistical samples.",
+    "file": "16.png"
+  },
+  {
+    "id": 17,
+    "title": "National dependence: substantive-output screen",
+    "caption": "\u2265100 kt basin production; mapped ISO candidate. Small fragments removed for this view only.",
+    "file": "17.png"
+  },
+  {
+    "id": 18,
+    "title": "Irrigation dependence by crop",
+    "caption": "Same \u2265100 kt screen; modeled irrigated production is not drought sensitivity.",
+    "file": "18.png"
+  },
+  {
+    "id": 19,
+    "title": "Basin-scale crop yields",
+    "caption": "Twelve basins; zero harvested area yields remain undefined.",
+    "file": "19.png"
+  },
+  {
+    "id": 20,
+    "title": "Empirical exceedance: All positive mapped rows",
+    "caption": "Unweighted row exceedance, not annual hazard probability. Observations share basins/countries and are not independent.",
+    "file": "20.png"
+  },
+  {
+    "id": 21,
+    "title": "Empirical exceedance: At least 100 kt of basin output",
+    "caption": "Unweighted row exceedance, not annual hazard probability. Observations share basins/countries and are not independent.",
+    "file": "21.png"
+  },
+  {
+    "id": 22,
+    "title": "Dependence sensitivity to production scale",
+    "caption": "Shows how the empirical distribution changes with the minimum basin output; no inferential p-values.",
+    "file": "22.png"
+  },
+  {
+    "id": 23,
+    "title": "Empirical exceedance of irrigation dependence",
+    "caption": "\u2265100 kt screen. No inference about irrigation-water source or hazard frequency.",
+    "file": "23.png"
+  },
+  {
+    "id": 24,
+    "title": "Conditional exposure under uniform basin loss",
+    "caption": "Arithmetic scenarios only: L = basin share \u00d7 imposed fractional loss. No event probabilities, adaptation, crop calendar or cascade modeled.",
+    "file": "24.png"
+  },
+  {
+    "id": 25,
+    "title": "National production agreement",
+    "caption": "Unique geometry\u2013crop pairs within the pilot that have positive FAOSTAT denominator and positive modeled production. Log axes; FAOSTAT may inform MapSPAM, so not independent validation.",
+    "file": "25.png"
+  },
+  {
+    "id": 26,
+    "title": "Reference-period sensitivity of national agreement",
+    "caption": "Unique geometry\u2013crop pairs with positive matched denominators in both periods. Temporal averaging can improve or worsen agreement.",
+    "file": "26.png"
+  },
+  {
+    "id": 27,
+    "title": "Cross-source anomalies versus spatial shares",
+    "caption": "Cross-source ratios can exceed 100%; internal shares cannot except for tolerance. Positive ratios shown on log y axis.",
+    "file": "27.png"
+  },
+  {
+    "id": 28,
+    "title": "Global national partition residual",
+    "caption": "Country assignment excludes offshore/coastal or unmatched raster fractions. Residual preserved; national sums match the geometry union within 0.01 tonne.",
+    "file": "28.png"
+  },
+  {
+    "id": 29,
+    "title": "National denominator coverage",
+    "caption": "All 282 rows, including unassigned territory and zero modeled denominators; geometry match is not proof of FAOSTAT territorial equivalence.",
+    "file": "29.png"
+  },
+  {
+    "id": 30,
+    "title": "Basin\u2013national production dependency network",
+    "caption": "Edge means at least one staple has \u2265100 kt modeled basin output and \u226550% national share. Width is number of qualifying crops. Not trade flows.",
+    "file": "30.png"
+  },
+  {
+    "id": 31,
+    "title": "Wheat: selected trade-network connections",
+    "caption": "Top three positive outbound network-weight links for each selected exporter (up to six highest basin\u2013export overlap rows, distinct nodes). Edges show national reference-network context only; no basin origin attribution.",
+    "file": "31.png"
+  },
+  {
+    "id": 32,
+    "title": "Maize: selected trade-network connections",
+    "caption": "Top three positive outbound network-weight links for each selected exporter (up to six highest basin\u2013export overlap rows, distinct nodes). Edges show national reference-network context only; no basin origin attribution.",
+    "file": "32.png"
+  },
+  {
+    "id": 33,
+    "title": "Rice: selected trade-network connections",
+    "caption": "Top three positive outbound network-weight links for each selected exporter (up to six highest basin\u2013export overlap rows, distinct nodes). Edges show national reference-network context only; no basin origin attribution.",
+    "file": "33.png"
+  },
+  {
+    "id": 34,
+    "title": "Production concentration meets exporter importance",
+    "caption": "Marker size scales with square root of basin output. Crop-specific network weights are unit-agnostic; ranks/relative shares do not establish physical trade volumes.",
+    "file": "34.png"
+  },
+  {
+    "id": 35,
+    "title": "Joint production and irrigation concentration",
+    "caption": "\u2265100 kt output screen. Upper right indicates simultaneous concentration, not hydrological hazard or observed shortage.",
+    "file": "35.png"
+  },
+  {
+    "id": 36,
+    "title": "Exploratory rank relationships",
+    "caption": "Spearman correlations across 12 purposively selected basins; no hypothesis tests or causal interpretation. High-share count depends on partition and size.",
+    "file": "36.png"
+  },
+  {
+    "id": 37,
+    "title": "Diversity and productive capacity",
+    "caption": "Twelve pilot basins; association is descriptive. Point color indicates irrigation mass share, not a risk category.",
+    "file": "37.png"
+  }
+]

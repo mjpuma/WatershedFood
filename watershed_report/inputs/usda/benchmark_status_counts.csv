@@ -1,0 +1,13 @@
+crop,mapspam_usda_comparison_status,rows
+maize,missing_psd_national_reference,19
+maize,provisional_cross_source_comparison,59
+maize,ratio_gt_one_review,4
+maize,unassigned_boundary,11
+maize,zero_psd_production,1
+rice,rice_milling_conversion_required,83
+rice,unassigned_boundary,11
+wheat,missing_psd_national_reference,24
+wheat,provisional_cross_source_comparison,52
+wheat,ratio_gt_one_review,3
+wheat,unassigned_boundary,11
+wheat,zero_psd_production,4

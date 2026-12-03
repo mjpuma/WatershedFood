@@ -1,0 +1,72 @@
+{'rows': 282, 'spatial_defined': 235, 'positive_defined': 208, 'spatial_gt_one': 0, 'screen_rows': 114, 'screen_ge50': 70, 'screen_ge90': 40, 'distinct_screen_jurisdictions': 48, 'national_agreement_pairs': 176, 'cross_2020_gt1': 18, 'cross_mean_gt1': 22, 'national_median_ratio': 0.9943441039491445, 'national_ratio_outside_20pct': 30, 'screen_irrigated_ge50_and_share_ge50': 27, 'population_total_selected': 1886616997.599155}
+thresholds   min_t  rows  share_ge_50pct  share_ge_90pct
+      0   202              90              54
+   1000   158              82              49
+  10000   142              81              48
+ 100000   114              70              40
+1000000    65              45              27
+trade overlap              basin                  country  crop  spatial_share  global_export_weight_share  export_overlap_index  irrigation_share
+       mississippi United States of America maize       0.858220                    0.281629              0.241700          0.177528
+          la_plata                Argentina maize       0.822808                    0.186284              0.153276          0.112276
+ganges_brahmaputra                    India  rice       0.335725                    0.336885              0.113101          0.764747
+          la_plata                   Brazil maize       0.506227                    0.166488              0.084281          0.061455
+             indus                 Pakistan  rice       0.880054                    0.093576              0.082352          0.990481
+       mississippi United States of America wheat       0.610766                    0.119049              0.072711          0.195069
+            amazon                   Brazil maize       0.261463                    0.166488              0.043530          0.003335
+       mississippi United States of America  rice       0.615749                    0.069392              0.042728          1.000000
+          la_plata                Argentina wheat       0.790923                    0.047441              0.037522          0.018564
+    murray_darling                Australia wheat       0.553982                    0.067670              0.037488          0.082117
+            mekong                 Thailand  rice       0.259911                    0.139638              0.036293          0.624250
+            danube                  Romania maize       0.986291                    0.032773              0.032324          0.109857
+            mekong                  Vietnam  rice       0.232003                    0.117972              0.027370          0.971253
+            danube                  Romania wheat       0.973834                    0.025997              0.025317          0.000000
+             indus                    India  rice       0.068249                    0.336885              0.022992          0.523013
+irrigated              basin                  country  crop        value  spatial_share  irrigation_share
+ganges_brahmaputra                    India wheat 6.893650e+07       0.643343          0.943685
+ganges_brahmaputra               Bangladesh  rice 5.058856e+07       0.930488          0.634184
+             indus                 Pakistan wheat 2.209442e+07       0.866122          0.911038
+             indus                 Pakistan  rice 1.102025e+07       0.880054          0.990481
+            mekong                 Cambodia  rice 9.419708e+06       0.845542          0.656597
+             indus                 Pakistan maize 8.878442e+06       0.981424          0.988140
+              nile                    Egypt wheat 7.547234e+06       0.874405          1.000000
+              nile                    Egypt maize 6.645900e+06       0.895459          1.000000
+ganges_brahmaputra                    Nepal  rice 5.651476e+06       1.000000          0.577061
+       mississippi United States of America  rice 5.626240e+06       0.615749          1.000000
+ganges_brahmaputra               Bangladesh maize 3.853049e+06       0.993701          0.639740
+            mekong                     Laos  rice 3.447859e+06       0.970061          0.827202
+              nile                    Egypt  rice 3.142787e+06       0.676104          1.000000
+ganges_brahmaputra                    Nepal maize 2.793087e+06       1.000000          0.781279
+ganges_brahmaputra                    Nepal wheat 2.115805e+06       1.000000          0.989066
+          la_plata                Argentina  rice 1.413516e+06       1.000000          0.906185
+          la_plata                 Paraguay  rice 1.150682e+06       1.000000          0.999901
+ganges_brahmaputra               Bangladesh wheat 1.047754e+06       0.998219          0.909486
+              nile                    Sudan wheat 6.804650e+05       0.998842          0.996516
+          la_plata                  Uruguay  rice 6.292393e+05       0.512816          0.986391
+basin                     irrigation_mass_share  high_share_rows  screen_rows
+basin                                                                  
+murray_darling                   0.152503                3            3
+mississippi                      0.183600                3            4
+la_plata                         0.098602               11           13
+amazon                           0.066316                4            9
+danube                           0.068536               19           26
+mekong                           0.297129                4           10
+zambezi                          0.113174                5            8
+nile                             0.519369               11           18
+yellow                           0.381249                0            3
+ganges_brahmaputra               0.708446                7           10
+indus                            0.827792                3            7
+colorado                         0.982050                0            3
+agreement   country  crop  national_agreement_2020  national_agreement_mean
+ Zimbabwe  rice                 8.159504                 1.110032
+Australia  rice                 3.583882                 0.999956
+  Moldova maize                 2.421656                 0.999379
+    Sudan maize                 2.412846                 1.580809
+  Moldova wheat                 1.951844                 1.016350
+  Burundi wheat                 1.797168                 1.203622
+ Suriname maize                 1.692964                 0.932357
+   Zambia  rice                 1.506884                 1.203389
+   Bhutan  rice                 1.420941                 1.595145
+  Romania wheat                 1.406644                 0.994548
+  Romania maize                 1.394783                 0.997603
+     Laos maize                 1.306000                 1.330898
+figures 37

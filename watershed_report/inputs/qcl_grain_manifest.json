@@ -1,0 +1,20 @@
+{
+  "source": "Production_Crops_Livestock_E_All_Data_(Normalized).csv",
+  "source_sha256": "c4ff713e4b8e0f30eadf5a37632ede4faf95bb8e60c12becd16ef793b0cbac01",
+  "extract_sha256": "3992aa18d0f9a392651390abe721bfbea615881e2e95a9522dc6b718c1ed6b49",
+  "rows": 1605,
+  "years": [
+    2019,
+    2020,
+    2021
+  ],
+  "item_codes": {
+    "15": "wheat",
+    "27": "rice",
+    "56": "maize"
+  },
+  "element": 5510,
+  "unit": "t",
+  "rice": "paddy",
+  "scope": "all FAOSTAT reporting areas, including aggregates"
+}

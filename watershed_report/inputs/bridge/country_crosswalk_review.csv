@@ -1,0 +1,17 @@
+basin,intersection_id,admin_code,iso3,country,area_km2,is_residual,iso3_clean,crosswalk_status,population_reported_part,valid_cell_fraction,population_reported_basin,share_of_basin_residents
+mississippi,mississippi__UNASSIGNED,UNASSIGNED,,Unassigned boundary residual,1.5481474183889078e-07,True,,unassigned_boundary_residual,0.0,,82923907.95298761,0.0
+colorado,colorado__UNASSIGNED,UNASSIGNED,,Unassigned boundary residual,17.309960452599526,True,,unassigned_boundary_residual,1.0964206374180165e-09,1.0000000000000104,13347080.803587392,8.214684945365158e-17
+la_plata,la_plata__BRI,BRI,-99,Brazilian Island,2.824552879019748,False,,missing_iso3_review_required,0.00031172613066447915,1.0000000000003049,116738960.46114399,2.6702835919824363e-12
+la_plata,la_plata__UNASSIGNED,UNASSIGNED,,Unassigned boundary residual,916.8017849601049,True,,unassigned_boundary_residual,19525.49797368564,1.0000000000000666,116738960.46114399,0.00016725776807122256
+amazon,amazon__FRA,FRA,-99,France,94.1971453024351,False,,missing_iso3_review_required,0.0,1.0000000000231803,34168696.31977566,0.0
+amazon,amazon__UNASSIGNED,UNASSIGNED,,Unassigned boundary residual,4151.0611124707,True,,unassigned_boundary_residual,35232.701369593866,1.000000000000012,34168696.31977566,0.001031139761372821
+danube,danube__KOS,KOS,-99,Kosovo,5445.34620653699,False,,missing_iso3_review_required,830993.291443312,1.0000000000000093,77909796.97392914,0.010666094942095488
+danube,danube__UNASSIGNED,UNASSIGNED,,Unassigned boundary residual,9.862836866277115e-05,True,,unassigned_boundary_residual,1.0193228699460764e-11,,77909796.97392914,1.3083372175737684e-19
+nile,nile__BRT,BRT,-99,Bir Tawil,2019.4538402713017,False,,missing_iso3_review_required,0.0,1.000000000000014,294829654.9595131,0.0
+nile,nile__UNASSIGNED,UNASSIGNED,,Unassigned boundary residual,1561.227703332112,True,,unassigned_boundary_residual,549842.1537246705,1.000000000000048,294829654.9595131,0.0018649486049840422
+zambezi,zambezi__UNASSIGNED,UNASSIGNED,,Unassigned boundary residual,15.303478387040776,True,,unassigned_boundary_residual,26.346924120588216,1.0000000000001867,50619028.432053074,5.204944649610218e-07
+mekong,mekong__UNASSIGNED,UNASSIGNED,,Unassigned boundary residual,796.3018315831752,True,,unassigned_boundary_residual,197524.83812869506,1.0000000000000904,62156588.27947473,0.0031778584313631236
+yellow,yellow__UNASSIGNED,UNASSIGNED,,Unassigned boundary residual,3.5112957993627383,True,,unassigned_boundary_residual,0.0,0.9999999999999197,133909682.16482532,0.0
+ganges_brahmaputra,ganges_brahmaputra__UNASSIGNED,UNASSIGNED,,Unassigned boundary residual,3016.4481680962717,True,,unassigned_boundary_residual,1072307.0655488165,1.0000000000000926,780527958.4834932,0.0013738227489406376
+indus,indus__KAS,KAS,-99,Siachen Glacier,2081.174630831992,False,,missing_iso3_review_required,60.57204137471161,1.0000000000000098,237260053.97899258,2.55298101635241e-07
+indus,indus__UNASSIGNED,UNASSIGNED,,Unassigned boundary residual,22.57540470190632,True,,unassigned_boundary_residual,126.2078470022316,1.0000000000001446,237260053.97899258,5.319388783979888e-07

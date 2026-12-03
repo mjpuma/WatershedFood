@@ -1,0 +1,16 @@
+{
+  "sheaf_mapping_unchanged": true,
+  "supplementary_mapping": "https://raw.githubusercontent.com/mjpuma/FoodShockCascadeModel/master/outputs/export_for_partners/country_lookup_ISO3_FAO.csv",
+  "imported_fsc_rows": 195,
+  "sheaf_fsc_conflicts": {
+    "176": {
+      "sheaf_iso3": "TMP",
+      "fsc_iso3": "TLS"
+    }
+  },
+  "supplemental_codes_eligible": {
+    "276": "SDN"
+  },
+  "critical_disambiguation": "FAOSTAT 276: Sudan (SDN); M49 276: Germany (DEU)",
+  "interpretation": "Source-specific adapters; preserve all conflicts; never silently harmonize."
+}

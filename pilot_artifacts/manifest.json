@@ -1,0 +1,58 @@
+[
+  {
+    "name": "mapspam-all-crops",
+    "run_id": 46786755986,
+    "artifact_id": 15561674307,
+    "file": "15561674307.zip",
+    "sha256": "7a10d05364f3bc552b3026a0595f0cb882e41979c897454fd16cc33f48c93483",
+    "source": "https://github.com/mjpuma/CMIP_RiverBasin/actions/runs/46786755986/artifacts/15561674307"
+  },
+  {
+    "name": "rbfst-population",
+    "run_id": 46934153172,
+    "artifact_id": 15635662309,
+    "file": "15635662309.zip",
+    "sha256": "ed82c28acdf910747ebbe7935061b9d9d4683df8b1ff47f780fb89f54d1fe20a",
+    "source": "https://github.com/mjpuma/CMIP_RiverBasin/actions/runs/46934153172/artifacts/15635662309"
+  },
+  {
+    "name": "rbfst-diversity-partition",
+    "run_id": 46891356294,
+    "artifact_id": 15609965130,
+    "file": "15609965130.zip",
+    "sha256": "d7e17704a5660ac3059aea57884bff17b9f9ad1229e24e93659641af3f28c47f",
+    "source": "https://github.com/mjpuma/CMIP_RiverBasin/actions/runs/46891356294/artifacts/15609965130"
+  },
+  {
+    "name": "rbfst-productive-capacity",
+    "run_id": 46935244352,
+    "artifact_id": 15637431106,
+    "file": "15637431106.zip",
+    "sha256": "33618176a12c11a5a714c14a02e19ada917ee400881360e2206c9c05309e2172",
+    "source": "https://github.com/mjpuma/CMIP_RiverBasin/actions/runs/46935244352/artifacts/15637431106"
+  },
+  {
+    "name": "basin-country-accounting",
+    "run_id": 46938867254,
+    "artifact_id": 15639111093,
+    "file": "15639111093.zip",
+    "sha256": "bd66cc22d36e618a6fbe05f0c82f21f01b09ec9c493429df13effa184f1f482d",
+    "source": "https://github.com/mjpuma/CMIP_RiverBasin/actions/runs/46938867254/artifacts/15639111093"
+  },
+  {
+    "name": "basin-country-food-overlay",
+    "run_id": 46723958232,
+    "artifact_id": 15529220908,
+    "file": "15529220908.zip",
+    "sha256": "4ef6cba89e3d6dcff9fa5e73b1d204c65549aaaca0c63289fe9726685f6273f4",
+    "source": "https://github.com/mjpuma/CMIP_RiverBasin/actions/runs/46723958232/artifacts/15529220908"
+  },
+  {
+    "name": "basin-country-food-overlay",
+    "run_id": 46640190149,
+    "artifact_id": 15484751462,
+    "file": "15484751462.zip",
+    "sha256": "03bd6c8a7d552b6f7089e683735582814a6041779f9361971b8073c5f9a8b43a",
+    "source": "https://github.com/mjpuma/CMIP_RiverBasin/actions/runs/46640190149/artifacts/15484751462"
+  }
+]

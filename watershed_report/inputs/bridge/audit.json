@@ -1,0 +1,13 @@
+{
+  "basins": 12,
+  "intersection_rows": 94,
+  "countries_by_admin_code": 72,
+  "iso3_candidates": 78,
+  "crosswalk_review_rows": 16,
+  "crop_categories": 46,
+  "source_mapspam_run": 46786755986,
+  "source_population_run": 46934153172,
+  "source_country_boundary": "Natural Earth 10m de facto ADM0_A3/ISO_A3",
+  "national_denominators": "intentionally absent; obtain and independently match national production/utilization/trade data",
+  "caveat": "Do not add selected basin intersections into national shares without checking overlapping basins, incomplete coverage and differing crop nomenclature."
+}

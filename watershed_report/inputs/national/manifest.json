@@ -1,0 +1,26 @@
+{
+  "boundary_url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.1/geojson/ne_10m_admin_0_countries.geojson",
+  "boundary_sha256": "239eec57ac17f100a11e2536cffc56752c318b50ae765b0918ff7aab4ce8f255",
+  "raster_url": "https://digital-atlas.s3.amazonaws.com/cdh/data/mapspam2020-v2r2/cog/spam2020-production-all.tif",
+  "raster_shape": [
+    2160,
+    4320
+  ],
+  "transform": [
+    0.0833333333333144,
+    0.0,
+    -180.0,
+    0.0,
+    -0.0833333333333144,
+    90.00000000000004,
+    0.0,
+    0.0,
+    1.0
+  ],
+  "nodata": -3.4028234663852886e+38,
+  "raster_tags": {
+    "AREA_OR_POINT": "Area"
+  },
+  "boundary_precedence": "ADM0_A3 ascending",
+  "estimand": "sum of valid modeled allocations weighted by geographic cell overlap"
+}

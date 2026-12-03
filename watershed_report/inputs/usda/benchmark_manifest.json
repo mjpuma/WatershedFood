@@ -1,0 +1,79 @@
+{
+  "source": "USDA Foreign Agricultural Service PSD via SHEAF committed country dataset",
+  "reference_url": "https://raw.githubusercontent.com/mjpuma/sheaf-model/main/data/usda_psd/psd_grains_country_year.csv",
+  "reference_sha256": "6851351d5490cc7f71846f0ff7f5af1e12cbfb4392ac6e6c5d03eee1157c1542",
+  "crosswalk_url": "https://raw.githubusercontent.com/mjpuma/sheaf-model/main/data/faostat_network/country_conversion_table.csv",
+  "crosswalk_sha256": "31e76e2d9332f922f48ad1e6e7de24e276f29a8a77565e5711bb3d8337e63512",
+  "source_data_year": 2020,
+  "reference_year_semantics": "USDA marketing year, not necessarily calendar 2020",
+  "mapspam_year": 2020,
+  "usda_unit": "1000 MT, converted to metric tonnes",
+  "rice_exclusion": "MapSPAM/FAOSTAT primary rice is paddy; USDA PSD Rice, Milled is not comparable without documented conversion",
+  "country_codes": "SHEAF fixed ISO3 alpha to USDA PSD Country_Code; ambiguous codes excluded",
+  "rows": 282,
+  "matched_wheat_maize": 123,
+  "ratio_gt_one": 7,
+  "disclaimer": "Exploratory USDA benchmarks only. FAOSTAT national denominator, actual self-sufficiency and food security NOT derived.",
+  "status_counts": [
+    {
+      "crop": "maize",
+      "mapspam_usda_comparison_status": "missing_psd_national_reference",
+      "rows": 19
+    },
+    {
+      "crop": "maize",
+      "mapspam_usda_comparison_status": "provisional_cross_source_comparison",
+      "rows": 59
+    },
+    {
+      "crop": "maize",
+      "mapspam_usda_comparison_status": "ratio_gt_one_review",
+      "rows": 4
+    },
+    {
+      "crop": "maize",
+      "mapspam_usda_comparison_status": "unassigned_boundary",
+      "rows": 11
+    },
+    {
+      "crop": "maize",
+      "mapspam_usda_comparison_status": "zero_psd_production",
+      "rows": 1
+    },
+    {
+      "crop": "rice",
+      "mapspam_usda_comparison_status": "rice_milling_conversion_required",
+      "rows": 83
+    },
+    {
+      "crop": "rice",
+      "mapspam_usda_comparison_status": "unassigned_boundary",
+      "rows": 11
+    },
+    {
+      "crop": "wheat",
+      "mapspam_usda_comparison_status": "missing_psd_national_reference",
+      "rows": 24
+    },
+    {
+      "crop": "wheat",
+      "mapspam_usda_comparison_status": "provisional_cross_source_comparison",
+      "rows": 52
+    },
+    {
+      "crop": "wheat",
+      "mapspam_usda_comparison_status": "ratio_gt_one_review",
+      "rows": 3
+    },
+    {
+      "crop": "wheat",
+      "mapspam_usda_comparison_status": "unassigned_boundary",
+      "rows": 11
+    },
+    {
+      "crop": "wheat",
+      "mapspam_usda_comparison_status": "zero_psd_production",
+      "rows": 4
+    }
+  ]
+}
