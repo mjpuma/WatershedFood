@@ -1,8 +1,8 @@
-# Watershed Food Systems
+# WatershedFood
 
 Research software for watershed–national agricultural accounting, irrigation, population, and international food-system context.
 
-**Research status:** exploratory 12-basin structural pilot, not a validated hazard or food-insecurity model. The project name is provisional.
+**Research status:** exploratory 12-basin structural pilot, not a validated hazard or food-insecurity model.
 
 - [46-page pilot report](watershed_report/Watersheds_Food_Systems_Research_Report.pdf) and [reproduction instructions](watershed_report/README.md)
 - [Full methodology](docs/FOOD_SYSTEM_TYPOLOGY.md), [MapSPAM verification](docs/MAPSPAM_VERIFICATION.md), [historical pilot record](docs/RBFST_PILOT_RESULTS_REPORT.md)
