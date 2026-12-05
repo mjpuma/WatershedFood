@@ -1,0 +1,29 @@
+name: Phase 1 spatial diversity
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/phase1-diversity.yml
+      - python/phase1_*.py
+      - python/test_phase1_metrics.py
+permissions:
+  contents: read
+jobs:
+  diversity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy pandas matplotlib geopandas shapely rasterio requests exactextract pytest
+      - run: python -m pytest python/test_phase1_metrics.py
+      - run: python python/phase1_composition.py
+      - run: python python/audit_basin_geometries.py
+      - run: python python/phase1_spatial.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: phase1-diversity
+          path: results/phase1/
