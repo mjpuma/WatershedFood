@@ -31,3 +31,5 @@ python ../FoodNutritionDB/scripts/report_model_energy.py watershed \
 ```
 
 This named scenario supplies U.S. and Cambodian paddy-to-milled recovery factors. Unsupported rows are retained with a reason, not a zero.
+
+See [Research Model Connections](https://mjpuma.github.io/model-connections.html) for the cross-project map.
