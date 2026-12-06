@@ -19,3 +19,15 @@ Research software for watershed–national agricultural accounting, irrigation, 
 Use Python 3.13. Create a virtual environment, install `watershed_report/requirements.txt`, verify `watershed_report/SHA256SUMS.txt`, then run `python watershed_report/analyze.py` and `python watershed_report/build_report.py`. The original archived files remain available from Git history; use a temporary copy for reruns. No bulk FAOSTAT or global raster download is required for this reproduction.
 
 The live source workflows are manually dispatched. Historical workflow dependencies have been replaced with checksum-verified, frozen pilot artifacts, not new-run outputs. See [Python documentation](python/README.md) before refreshing source data. For raw FAOSTAT use `FAOSTAT_DATA_DIR` and `FAOSTAT_SNAPSHOT` (default 2026-11-19). AgriMate and SHEAF are not modified.
+
+## FoodNutritionDB energy reporting
+
+The [FoodNutritionDB reporter](https://github.com/mjpuma/FoodNutritionDB/blob/fe397b5b00f0402e2688efc5798130115d51447d/docs/model-energy-reporting.md#watershedfood) adds illustrative kcal equivalents to a new CSV without changing the watershed model or its outputs. From this repository, with FoodNutritionDB checked out alongside it:
+
+```sh
+python ../FoodNutritionDB/scripts/report_model_energy.py watershed \
+  watershed_report/tables/integrated_grain_rows.csv watershed_energy.csv \
+  --paddy-scenario watershed_rice_pilot
+```
+
+This named scenario supplies U.S. and Cambodian paddy-to-milled recovery factors. Unsupported rows are retained with a reason, not a zero.
